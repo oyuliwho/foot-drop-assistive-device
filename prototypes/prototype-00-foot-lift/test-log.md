@@ -180,7 +180,7 @@ I recorded and added a short edited video of the tests.
 
 ### Demonstration Video
 
-[Watch the Prototype 00 walking demonstration](media/videos/prototype00-video-demo.mp4)
+[Watch the Prototype 00 walking demonstration](media/videos/prototype00_test_video.mp4)
 - Tester does not have foot drop
 
 ## Photo Index
