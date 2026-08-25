@@ -1,0 +1,2 @@
+prototypes/prototype-02-bowden-cable-routing/media/videos/prototype02_test_video.mp4 filter=lfs diff=lfs merge=lfs -text
+prototypes/prototype-02-bowden-cable-routing/media/videos/prototype02_build_test_video.mp4 filter=lfs diff=lfs merge=lfs -text
