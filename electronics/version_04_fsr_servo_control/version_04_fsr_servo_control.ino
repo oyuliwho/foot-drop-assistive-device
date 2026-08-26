@@ -1,3 +1,5 @@
+// Version 04: Use an FSR to control a servo and report results through USB.
+
 #include <Servo.h>
 
 // Servo

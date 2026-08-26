@@ -1,3 +1,5 @@
+// Version 03: Read two FSR sensors through USB and HC-05 Bluetooth.
+
 #include <SoftwareSerial.h>
 
 // Arduino RX = D9, Arduino TX = D4

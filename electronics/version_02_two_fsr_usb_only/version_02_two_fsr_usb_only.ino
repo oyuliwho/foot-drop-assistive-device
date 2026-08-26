@@ -1,3 +1,5 @@
+// Version 02: Read two FSR sensors through the USB Serial Monitor only.
+
 int fsrPin1 = A1;
 int fsrReading1;
 

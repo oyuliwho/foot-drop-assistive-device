@@ -196,35 +196,47 @@ MS-related foot drop can change where and how the foot contacts the ground. A pe
 
 See [Typical Walking Cycle vs. MS-Related Foot Drop](../research/normal-walking-vs-ms-foot-drop.md) for the gait-cycle comparison.
 
-## Current Arduino Files
+## Arduino Code Versions
 
-### USB-only FSR readings
+The version numbers follow the development order confirmed by the project author. See the [detailed code version history](code-version-history.md) for the code changes, circuit evidence, and timestamp limitations.
 
-[Open the USB-only FSR sketch](../prototypes/sketch_aug15a/fsr-though-usb-only/fsr-though-usb-only.ino)
+### Version 01 — One FSR Through USB Only
 
-This sketch:
+[Open Version 01](version_01_single_fsr_usb_only/version_01_single_fsr_usb_only.ino)
 
-- Reads FSR 1 from analog pin `A1`.
-- Reads FSR 2 from analog pin `A2`.
-- Prints both readings to the USB serial monitor.
+- Reads one FSR from analog pin `A0`.
+- Prints the raw reading to the USB Serial Monitor.
+- Describes the reading as no pressure, light touch, light squeeze, medium squeeze, or big squeeze.
+- Takes a new reading every 1,000 milliseconds.
+- Was recovered from the original Arduino sketch saved as `surprising_luulia1.ino`; the August 6 Codex task documents the earlier single-FSR wiring discussion.
+
+### Version 02 — Two FSRs Through USB Only
+
+[Open Version 02](version_02_two_fsr_usb_only/version_02_two_fsr_usb_only.ino)
+
+- Adds a second FSR and reads the sensors from analog pins `A1` and `A2`.
+- Prints both readings to the USB Serial Monitor.
 - Takes a new reading every 500 milliseconds.
 
-### Bluetooth and FSR readings
+### Version 03 — Two FSRs Through USB and Bluetooth
 
-[Open the Bluetooth FSR sketch](../prototypes/bluetooth_fsr_reading/bluetooth_fsr_reading.ino)
+[Open Version 03](version_03_two_fsr_usb_bluetooth/version_03_two_fsr_usb_bluetooth.ino)
 
-This sketch:
-
-- Reads the two FSR inputs.
-- Prints readings through the USB connection.
-- Sends the same readings through the HC-05 connection.
+- Retains the two FSR inputs and USB output from Version 02.
+- Sends the same readings through an HC-05 Bluetooth connection.
 - Uses Arduino pins `D9` and `D4` for software serial communication.
+- Takes a new reading every 500 milliseconds.
 
-### Duplicate or earlier sketch
+### Version 04 — FSR Servo Control
 
-[Open the earlier sketch](../prototypes/sketch_aug12a/sketch_aug12a.ino)
+[Open Version 04](version_04_fsr_servo_control/version_04_fsr_servo_control.ino)
 
-This file currently appears to contain the same program as the Bluetooth FSR sketch. It should be kept until its history and purpose are confirmed. Later, it can either be labeled as an earlier version or removed if it is a true duplicate.
+- Reads both FSRs but uses only FSR 2 to control the servo.
+- Controls a servo from Arduino pin `D3`.
+- Maps FSR 2 readings above the dead zone to a commanded position from `0` to `180` degrees.
+- Returns the servo to its resting command and detaches the control signal when FSR 2 is within the dead zone.
+- Reports both readings, the commanded servo position, and attachment state through USB.
+- Does not use Bluetooth.
 
 ## Electronics Test Plan
 

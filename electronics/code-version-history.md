@@ -1,0 +1,226 @@
+# Foot-Drop Electronics Code Version History
+
+## Purpose
+
+This document records how the Arduino code developed across four versions. It connects each program to the available circuit evidence and explains what changed between versions.
+
+The version order was confirmed by the project author:
+
+1. Read one sensor through USB only.
+2. Test two sensors through USB only.
+3. Read two sensors through USB and Bluetooth.
+4. Use an FSR to control a servo.
+
+
+## Version Index
+
+| Version | Name | Arduino sketch | Main change |
+|---|---|---|---|
+| 01 | One FSR Through USB Only | [Open code](version_01_single_fsr_usb_only/version_01_single_fsr_usb_only.ino) | Established the first sensor reading |
+| 02 | Two FSRs Through USB Only | [Open code](version_02_two_fsr_usb_only/version_02_two_fsr_usb_only.ino) | Added a second independent sensor |
+| 03 | Two FSRs Through USB and Bluetooth | [Open code](version_03_two_fsr_usb_bluetooth/version_03_two_fsr_usb_bluetooth.ino) | Added HC-05 wireless output |
+| 04 | FSR Servo Control | [Open code](version_04_fsr_servo_control/version_04_fsr_servo_control.ino) | Added sensor-controlled servo movement |
+
+Each version record below follows the same order: purpose, changes, code behavior, circuit evidence, result, and next step.
+
+## Version 01 — One FSR Through USB Only
+
+[Open the Version 01 Arduino sketch](version_01_single_fsr_usb_only/version_01_single_fsr_usb_only.ino)
+
+### Purpose
+
+Connect one force-sensitive resistor to the Arduino and verify that pressure changes could be read through the Arduino IDE's USB Serial Monitor.
+
+### What the Code Does
+
+- Reads one FSR from analog pin `A0`.
+- Classifies the reading as `No pressure`, `Light touch`, `Light squeeze`, `Medium squeeze`, or `Big squeeze` using thresholds of `10`, `200`, `500`, and `800`.
+- Produces raw values from `0` to `1023` based on the voltage measured at `A0`.
+- Waits 1,000 milliseconds between readings.
+
+
+| Single-FSR wiring diagram | Physical single-FSR circuit |
+|---|---|
+| ![Single-FSR wiring diagram](media/wiring-diagrams/hardware-01-single-fsr-diagram.png) | ![Physical Arduino and breadboard circuit with one FSR](media/breadboard-photos/hardware-01-single-fsr-photo-01.jpg) |
+
+### Result of This Version
+
+This version established the basic input path from one pressure sensor to an Arduino analog reading. It also translated ranges of raw readings into simple descriptions of the applied pressure.
+
+### Limitations and Next Step
+
+One sensor could report pressure at only one location. The next version added a second FSR so two locations could be measured independently.
+
+## Version 02 — Two FSRs Through USB Only
+
+[Open the Version 02 Arduino sketch](version_02_two_fsr_usb_only/version_02_two_fsr_usb_only.ino)
+
+### Purpose
+
+Read two force-sensitive resistors independently
+
+### Changes From Version 01
+
+- Added a second FSR input.
+- Changed the input pins from one sensor on `A0` to two sensors on `A1` and `A2`.
+- Added labels so both readings could be distinguished in the Serial Monitor.
+- Changed the interval between readings from 1,000 to 500 milliseconds.
+
+### What the Code Does
+
+- Reads FSR 1 from analog pin `A1`.
+- Reads FSR 2 from analog pin `A2`.
+- Prints both readings through the USB serial connection
+- Waits 500 milliseconds between readings.
+
+
+### Breadboard Evidence
+
+| Two-FSR wiring diagram | Physical two-FSR circuit |
+|---|---|
+| ![Two-FSR wiring diagram](media/wiring-diagrams/hardware-02-two-fsr-diagram.png) | ![Physical Arduino and breadboard circuit with two FSR sensors](media/breadboard-photos/hardware-02-two-fsr-photo-01.jpg) |
+
+### Result of This Version
+
+This version established that the Arduino could read two separate sensor inputs.
+
+### Limitations and Next Step
+
+This version required a USB cable and could not transmit data wirelessly. The next version added HC-05 Bluetooth output while retaining the USB readings.
+
+## Version 03 — Two FSRs Through USB and Bluetooth
+
+[Open the Version 03 Arduino sketch](version_03_two_fsr_usb_bluetooth/version_03_two_fsr_usb_bluetooth.ino)
+
+### Purpose
+
+Send the two FSR readings wirelessly while retaining the USB output used for testing and comparison.
+
+### Changes From Version 02
+
+- Added the `SoftwareSerial` library.
+- Added an HC-05 serial connection at `9600` baud.
+- Assigned Arduino pin `D9` as software receive and pin `D4` as software transmit.
+- Sent the same FSR 1 and FSR 2 readings through both USB and Bluetooth.
+- Kept the 500-millisecond reading interval.
+
+### What the Code Does
+
+- Reads FSR 1 from analog pin `A1`.
+- Reads FSR 2 from analog pin `A2`.
+- Prints both readings through USB at `9600` baud.
+- Transmits the same readings through the HC-05 at `9600` baud.
+- Waits 500 milliseconds between readings.
+
+### Breadboard Evidence
+
+| HC-05 wiring diagram | Physical two-FSR and HC-05 circuit |
+|---|---|
+| ![HC-05 and Arduino breadboard wiring diagram](media/wiring-diagrams/hardware-03-hc05-wiring-diagram.png) | ![Physical Arduino, breadboard, two FSR sensors, and HC-05 circuit](media/breadboard-photos/hardware-03-two-fsr-hc05-photo-01.jpg) |
+
+### Result of This Version
+
+This version added a second output path. The Arduino could continue displaying readings over USB while also transmitting them through the HC-05.
+
+### Limitations and Next Step
+
+idk yet
+
+## Version 04 — FSR Servo Control
+
+[Open the Version 04 Arduino sketch](version_04_fsr_servo_control/version_04_fsr_servo_control.ino)
+
+### Purpose
+
+Use pressure measured by FSR 2 to command a servo position as an early actuation experiment.
+
+### Changes From Version 03
+
+- Removed the HC-05 and `SoftwareSerial` code.
+- Added the Arduino `Servo` library.
+- Assigned the servo signal to digital pin `D3`.
+- Added an FSR 2 dead zone of `50` and an upper mapping value of `900`.
+- Mapped FSR 2 readings from `50–900` to servo commands from `0–180` degrees.
+- Returned the servo to the resting command and detached its signal when FSR 2 was within the dead zone.
+- Increased the update rate from one reading every 500 milliseconds to one every 100 milliseconds.
+- Added USB output for the commanded servo position and whether the servo signal was attached.
+
+### What the Code Does
+
+- Reads FSR 1 from analog pin `A1` and FSR 2 from analog pin `A2`.
+- Uses FSR 2 as the servo-control input.
+- Sends the servo control signal through digital pin `D3`.
+- Maps FSR 2 readings above the dead zone to a commanded servo position.
+- Returns to the resting command and detaches the servo signal when FSR 2 is within the dead zone.
+- Prints both sensor readings and the servo command through USB every 100 milliseconds.
+- Does not use Bluetooth.
+
+FSR 1 is still read and displayed, but it does not affect the servo in this version.
+
+### Circuit Evidence
+
+| Earlier servo-and-battery wiring plan | Physical FSR and servo test circuit |
+|---|---|
+| ![Draft two-FSR, servo, Arduino, and battery wiring plan](<../../../daily log/evidence/2026-08-13-battery-motor-wiring-plan.png>) | ![Physical Arduino, breadboard, FSR, and servo circuit](<../../../daily log/evidence/2026-08-20-servo-fsr-circuit.jpg>) |
+
+
+### Result of This Version
+
+- Demonstrated a basic pressure-to-servo command: the harder the fsr sensor is pressed, the more the motor changes
+- bluetooth had to be removed because it  caused the motor to shake even when no pressure was applied
+- The displayed servo value is a commanded position, not a measurement of the servo's actual angle.
+
+
+## Version Comparison
+
+| Feature | Version 01 | Version 02 | Version 03 | Version 04 |
+|---|---:|---:|---:|---:|
+| Reads one FSR on `A0` | Yes | No | No | No |
+| Reads FSR 1 on `A1` | No | Yes | Yes | Yes |
+| Reads FSR 2 on `A2` | No | Yes | Yes | Yes |
+| USB Serial output | Yes | Yes | Yes | Yes |
+| HC-05 Bluetooth output | No | No | Yes | No |
+| Servo control | No | No | No | Yes |
+| Sensor used for servo control | None | None | None | FSR 2 only |
+| Loop delay | 1,000 ms | 500 ms | 500 ms | 100 ms |
+
+
+
+### Copyable Version Record Template
+
+```markdown
+## Version 05 — Descriptive Name
+
+[Open the Version 05 Arduino sketch](version_05_short_description/version_05_short_description.ino)
+
+### Purpose
+
+State the specific question or capability this version was intended to test.
+
+### Changes From Version 04
+
+- List each code change.
+- List each wiring or hardware change.
+- Explain why each important change was made.
+
+### What the Code Does
+
+- List the input pins and sensors.
+- List the output pins and components.
+- Describe the control logic.
+- Record baud rates, thresholds, delays, and mapping ranges.
+
+### Circuit Evidence
+
+| Wiring diagram | Physical circuit |
+|---|---|
+| Add diagram | Add photograph |
+
+### Result of This Version
+
+Record what happened during testing. Separate observations from conclusions.
+
+### Limitations and Next Step
+
+State what this version did not demonstrate and what should change next.
+```
