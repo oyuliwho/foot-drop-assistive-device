@@ -161,7 +161,7 @@ FSR 1 is still read and displayed, but it does not affect the servo in this vers
 
 | Earlier servo-and-battery wiring plan | Physical FSR and servo test circuit |
 |---|---|
-| ![Draft two-FSR, servo, Arduino, and battery wiring plan](<../../../daily log/evidence/2026-08-13-battery-motor-wiring-plan.png>) | ![Physical Arduino, breadboard, FSR, and servo circuit](<../../../daily log/evidence/2026-08-20-servo-fsr-circuit.jpg>) |
+| ![Draft two-FSR, servo, Arduino, and battery wiring plan](../daily-log/evidence/2026-08-13-battery-motor-wiring-plan.png) | ![Physical Arduino, breadboard, FSR, and servo circuit](../daily-log/evidence/2026-08-20-servo-fsr-circuit.jpg) |
 
 
 ### Result of This Version

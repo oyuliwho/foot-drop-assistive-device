@@ -8,6 +8,7 @@ Early research and problem-definition stage.
 
 ## Documentation
 
+- [Daily activity log](daily-log/Foot%20Drop%20Daily%20Note%20Index.md)
 - [Electronics](electronics/README.md)
 - [Research](research/README.md)
 - [Prototypes](prototypes/README.md)
