@@ -7,6 +7,9 @@ The papers in `papers/` are third-party publications. They were not written by t
 ## Project Research Notes
 
 - [How Do Humans Walk?](how-do-humans-walk.md) — Notes created on August 23, 2026 about the stance and swing phases, the stages of walking, and the muscles involved.
+- [MS-related foot drop and problem definition](ms-foot-drop-and-problem-definition.md)
+- [Stages of walking notes](stages-of-walking-notes.md)
+- [Typical walking versus MS-related foot drop](normal-walking-vs-ms-foot-drop.md)
 
 ## Papers
 
