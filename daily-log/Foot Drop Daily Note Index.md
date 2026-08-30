@@ -1,6 +1,6 @@
 # Foot Drop Activity Log
 
-- Covers documented project activity from June 18 through August 25, 2026.
+- Covers documented project activity from June 18 through August 29, 2026.
 - Based on available project chats, files, Git history, and submitted evidence.
 - Dates without documented work are omitted.
 - Records completed activity only; plans and proposed next steps are omitted.
@@ -409,6 +409,10 @@
 
     ![Arduino, breadboard, FSR, and servo circuit](evidence/2026-08-20-servo-fsr-circuit.jpg)
 
+  - Additional FSR-controlled servo photos:
+
+    <img src="evidence/2026-08-20-fsr-servo-circuit-02.png" alt="FSR-controlled servo circuit" width="45%"> <img src="evidence/2026-08-20-fsr-servo-power-connection.jpg" alt="Servo power connection" width="45%">
+
 ## 2026-08-21
 
 - **Did**
@@ -461,10 +465,7 @@
   - Added the local video and YouTube links to the [Prototype 01 test log](../prototypes/prototype-01-direct-cord-drill/test-log.md).
   - Updated the [Prototype 02 test log](../prototypes/prototype-02-bowden-cable-routing/test-log.md) with a before-and-after photo table for the right- and left-facing tube tests.
   - Checked what remained unpushed and confirmed that Prototype 00 was already on GitHub.
-- **Evidence**
-  - August 24 photos:
 
-    <img src="evidence/2026-08-24-photo-01.png" alt="August 24 photo 1" width="45%"> <img src="evidence/2026-08-24-photo-02.png" alt="August 24 photo 2" width="45%">
 
 ## 2026-08-25
 
@@ -479,3 +480,43 @@
   - Published the [research folder](../research/README.md), [Prototypes 00–03](../prototypes/README.md), [electronics folder](../electronics/README.md), [JEI assessment](../JEI-submission-assessment.md), and daily documentation to GitHub in separate commits.
   - Located the project’s electronics photos and wiring diagrams, including the [HC-05 wiring diagram](evidence/2026-08-15-hc05-wiring-diagram.png).
   - Added dated photos and corrected activity dates in this log.
+- **Evidence**
+  - August 26 photos:
+
+    <img src="evidence/2026-08-24-photo-01.png" alt="August 24 photo 1" width="45%"> <img src="evidence/2026-08-24-photo-02.png" alt="August 24 photo 2" width="45%">
+
+## 2026-08-26
+
+- **Did**
+  - Organized the Arduino programs into Electronics Versions 01–04.
+  - Created the first [Version 05 gait-detection code](../electronics/version_05_fsr_gait_state_detection/version_05_fsr_gait_state_detection.ino).
+
+## 2026-08-27
+
+- **Did**
+  - Organized and pushed the daily log.
+  - Created the [project completion roadmap](../project-completion-roadmap.md) and [task list by project area](../project-task-list-by-area.md).
+  - Edited [Version 05](../electronics/version_05_fsr_gait_state_detection/version_05_fsr_gait_state_detection.ino).
+  - Planned the motor-and-spool system.
+  - Created a [servo-winch diagram](../prototypes/prototype-03-wearable-bowden-cable/media/diagrams/prototype-03-servo-winch-mechanism.svg).
+- **Evidence**
+  - August 27 photos:
+
+    <img src="evidence/2026-08-27-fsr-servo-circuit.jpg" alt="August 27 FSR and servo circuit" width="45%"> <img src="evidence/2026-08-27-motor-spool-sketch.jpg" alt="August 27 motor and spool sketch" width="45%">
+
+## 2026-08-28
+
+- **Did**
+  - Designed the spool connection.
+  - Created [Version 06 with gait-controlled servo movement](../electronics/version_06_gait_controlled_servo/version_06_gait_controlled_servo.ino).
+  - Built the motorized prototype.
+  - Took photos and filmed its testing.
+- **Evidence**
+  - August 28 photos:
+
+    <img src="evidence/2026-08-28-prototype-04-photo-01.jpg" alt="Prototype 04 components" width="30%"> <img src="evidence/2026-08-28-prototype-04-photo-02.jpg" alt="Prototype 04 electronics and shoe" width="30%"> <img src="evidence/2026-08-28-prototype-04-photo-03.png" alt="Prototype 04 being worn" width="30%">
+
+## 2026-08-29
+
+- **Did**
+  - Added the Prototype 04 photos and videos to the local raw-media folder.
