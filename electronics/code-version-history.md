@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document records how the Arduino code developed across six versions. It connects each program to the available circuit evidence and explains what changed between versions.
+This document records how the Arduino code developed across seven versions. It connects each program to the available circuit evidence and explains what changed between versions.
 
 The version order was confirmed by the project author:
 
@@ -12,6 +12,7 @@ The version order was confirmed by the project author:
 4. Use an FSR to control a servo.
 5. Detect basic gait states using heel and forefoot FSRs.
 6. Activate the cable servo during a detected swing.
+7. Send monitoring information through Bluetooth and use the servo's 180-degree pull range.
 
 
 ## Version Index
@@ -24,6 +25,7 @@ The version order was confirmed by the project author:
 | 04 | FSR Servo Control | [Open code](version_04_fsr_servo_control/version_04_fsr_servo_control.ino) | Added sensor-controlled servo movement |
 | 05 | FSR Gait-State Detection | [Open code](version_05_fsr_gait_state_detection/version_05_fsr_gait_state_detection.ino) | Added stance, pre-swing, and swing detection without motor control |
 | 06 | Gait-Controlled Servo | [Open code](version_06_gait_controlled_servo/version_06_gait_controlled_servo.ino) | Activates the cable servo during swing |
+| 07 | Gait-Controlled Servo with Bluetooth Output | [Open code](version_07_gait_controlled_servo_bluetooth/version_07_gait_controlled_servo_bluetooth.ino) | Uses separate sensor thresholds, Bluetooth output, and a 180-degree pull during swing |
 
 Each version record below follows the same order: purpose, changes, code behavior, circuit evidence, result, and next step.
 
@@ -259,35 +261,70 @@ Add results after testing.
 - USB and Bluetooth output may cause servo jitter, as observed during Version 04 testing.
 - Test the motor and spool on a rigid bench mount and empty shoe before a wearable test.
 
+## Version 07 — Gait-Controlled Servo with Bluetooth Output
+
+[Open the Version 07 Arduino sketch](version_07_gait_controlled_servo_bluetooth/version_07_gait_controlled_servo_bluetooth.ino)
+
+### Purpose
+
+Use the gait detection from Version 06, command the servo through its 180-degree range during swing, and send monitoring information through the HC-05 Bluetooth module.
+
+### Changes From Version 06
+
+- Removed the USB Serial output.
+- Kept the HC-05 connection on pins `D9` and `D4`.
+- Kept the FSR readings, gait-state logic, and pull timing unchanged.
+- Changed the pull command from 30 degrees to 180 degrees.
+- Changed from one shared threshold to separate thresholds: `1000` for FSR 1 and `100` for FSR 2.
+- Raised the FSR 1 threshold because unwanted sensor readings fluctuated from approximately `0` to `800` and were being treated as pressure.
+
+### What the Code Does
+
+- Reads the heel FSR on `A1` and forefoot FSR on `A2`.
+- Detects the same four walking stages as Version 06.
+- Commands the servo to 180 degrees during `SWING` after `PRE-SWING`.
+- Returns the servo to 0 degrees when ground contact is detected or after the 1,000-millisecond limit.
+- Sends the FSR readings, walking stage, and motor state through Bluetooth.
+
+### Result of This Version
+
+The separate thresholds worked during testing. Raising the FSR 1 threshold to `1000` prevented its approximately `0–800` noise range from being classified as contact. FSR 2 continued using a threshold of `100`.
+
+### Limitations and Next Step
+
+- Bluetooth must be connected to view the monitoring information.
+- The mechanical cable problem still needs to be corrected separately.
+- The 180-degree command must first be tested on an empty shoe or bench setup because the resulting cable movement depends on the spool size.
+
 
 ## Version Comparison
 
-| Feature | Version 01 | Version 02 | Version 03 | Version 04 | Version 05 | Version 06 |
-|---|---:|---:|---:|---:|---:|---:|
-| Reads one FSR on `A0` | Yes | No | No | No | No | No |
-| Reads FSR 1 on `A1` | No | Yes | Yes | Yes | Yes | Yes |
-| Reads FSR 2 on `A2` | No | Yes | Yes | Yes | Yes | Yes |
-| USB Serial output | Yes | Yes | Yes | Yes | Yes | Yes |
-| HC-05 Bluetooth output | No | No | Yes | No | Yes | Yes |
-| Servo control | No | No | No | Yes | No | Yes |
-| Sensor used for servo control | None | None | None | FSR 2 only | None | Gait stages |
-| Detects gait states | No | No | No | No | Yes | Yes |
-| Reading interval | 1,000 ms | 500 ms | 500 ms | 100 ms | 10 ms | 10 ms |
+| Feature | Version 01 | Version 02 | Version 03 | Version 04 | Version 05 | Version 06 | Version 07 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Reads one FSR on `A0` | Yes | No | No | No | No | No | No |
+| Reads FSR 1 on `A1` | No | Yes | Yes | Yes | Yes | Yes | Yes |
+| Reads FSR 2 on `A2` | No | Yes | Yes | Yes | Yes | Yes | Yes |
+| USB Serial output | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| HC-05 Bluetooth output | No | No | Yes | No | Yes | Yes | Yes |
+| Servo control | No | No | No | Yes | No | Yes | Yes |
+| Sensor used for servo control | None | None | None | FSR 2 only | None | Gait stages | Gait stages |
+| Detects gait states | No | No | No | No | Yes | Yes | Yes |
+| Reading interval | 1,000 ms | 500 ms | 500 ms | 100 ms | 10 ms | 10 ms | 10 ms |
 
 
 
 ### Copyable Version Record Template
 
 ```markdown
-## Version 07 — Descriptive Name
+## Version 08 — Descriptive Name
 
-[Open the Version 07 Arduino sketch](version_07_short_description/version_07_short_description.ino)
+[Open the Version 08 Arduino sketch](version_08_short_description/version_08_short_description.ino)
 
 ### Purpose
 
 State the specific question or capability this version was intended to test.
 
-### Changes From Version 06
+### Changes From Version 07
 
 - List each code change.
 - List each wiring or hardware change.
