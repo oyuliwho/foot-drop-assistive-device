@@ -508,6 +508,7 @@
 
 - **Did**
   - Designed the spool connection.
+  - 3D-designed and printed the servo case and spool.
   - Created [Version 06 with gait-controlled servo movement](../electronics/version_06_gait_controlled_servo/version_06_gait_controlled_servo.ino).
   - Built the motorized prototype.
   - Took photos and filmed its testing.
@@ -520,3 +521,33 @@
 
 - **Did**
   - Added the Prototype 04 photos and videos to the local raw-media folder.
+  - Pushed the daily log and electronics code history to GitHub.
+  - Created [Version 07 with gait-controlled servo movement and Bluetooth output](../electronics/version_07_gait_controlled_servo_bluetooth/version_07_gait_controlled_servo_bluetooth.ino).
+  - Changed Version 07 to pull the servo to `180°` during a valid swing and return it to `0°`.
+  - Set the FSR 1 threshold to `1000` because its unwanted readings reached about `800`; kept the FSR 2 threshold at `100`.
+  - Tried another servo while troubleshooting why the motor was not moving.
+  - Created a separate [servo motor test](../electronics/servo_motor_test/servo_motor_test.ino).
+  - Created a temporary non-Bluetooth Version 08 for testing.
+  - Filmed additional prototype test footage and took photos.
+
+## 2026-08-30
+
+- **Did**
+  - No Foot Drop project activity was recorded.
+
+## 2026-08-31
+
+- **Did**
+  - Filmed more Prototype 04 testing and took additional photos.
+  - Deleted the temporary Version 08.
+  - Added Version 07 and the separate FSR thresholds to the [electronics code history](../electronics/code-version-history.md).
+  - Created and revised the [Prototype 04 activity and observation log](../prototypes/prototype-04-motorized-bowden-cable/test-log.md).
+  - Documented the gait-detection changes from Versions 04–07, FSR 1 noise, servo troubleshooting, and movement of the Bowden-cable housing.
+  - Added Prototype 04 to the [prototype index](../prototypes/README.md).
+
+## 2026-09-01
+
+- **Did**
+  - Organized five Prototype 04 evidence images: the component layout, motor and spool, FSR placement, colored string markers, and FSR readings.
+  - Embedded the five images in the [Prototype 04 activity and observation log](../prototypes/prototype-04-motorized-bowden-cable/test-log.md).
+  - Reserved Photo 06 onward for pictures showing the prototype being worn.
