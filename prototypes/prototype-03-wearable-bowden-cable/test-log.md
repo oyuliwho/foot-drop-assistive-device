@@ -26,9 +26,17 @@ The prototype has three main assemblies:
 | Tubing length | 62 cm | Connects the thigh and waist guiding points |
 | Inner cable | String | Transfers the manual pull to the shoe |
 | Shoe connector | Lobster-claw clasp | Connects one end of the string to the shoelaces |
-| Thigh wrap | Cardboard with an attached white 3D-printed cable opening | Secures around the thigh and keeps the string exit point fixed above the knee |
+| Thigh wrap | Cardboard with an attached white 3D-printed [cable armor](cad/prototype-03-wearable-bowden-cable-cable-armor.stl) | Secures around the thigh and keeps the string exit point fixed above the knee |
 | Waist belt | Cardboard | Supports the upper cable-routing point |
 | Upper cable guide | Hollow rectangular cardboard piece | Guides the tube at the waist and keeps it close to the body |
+
+## CAD Files
+
+The STL is the primary link because GitHub can display it in its 3D-file viewer. The Fusion 360 (`.f3d`) file preserves the editable source model, and the STEP file provides an exchange format for other CAD programs.
+
+| Part | STL preview | Other file types |
+|---|---|---|
+| Cable armor | [Preview the cable armor](cad/prototype-03-wearable-bowden-cable-cable-armor.stl) | [Fusion 360 source](cad/prototype-03-wearable-bowden-cable-cable-armor.f3d) · [STEP file](cad/prototype-03-wearable-bowden-cable-cable-armor.step) |
 
 ## Components Laid Out Before Assembly
 
