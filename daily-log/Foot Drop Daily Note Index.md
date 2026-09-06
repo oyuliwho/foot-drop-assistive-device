@@ -551,3 +551,14 @@
   - Organized five Prototype 04 evidence images: the component layout, motor and spool, FSR placement, colored string markers, and FSR readings.
   - Embedded the five images in the [Prototype 04 activity and observation log](../prototypes/prototype-04-motorized-bowden-cable/test-log.md).
   - Reserved Photo 06 onward for pictures showing the prototype being worn.
+
+## 2026-09-05
+
+- **Did**
+  - Created the [first video brain-dump Markdown](../video-planning/first-brain-dump-transcript.md).
+  - Made a rough outline of the topics to cover in the Foot Drop video.
+  - Subclipped raw footage for the video in DaVinci Resolve.
+- **Evidence**
+  - September 5 images:
+
+    <img src="evidence/2026-09-05-brain-dump-outline.png" alt="Foot Drop video brain-dump outline" width="45%"> <img src="evidence/2026-09-05-video-subclips.png" alt="Foot Drop video subclips in DaVinci Resolve" width="45%">
