@@ -1,565 +1,324 @@
-# Raw Media Clip Log
+# Foot-drop raw clip log
 
-Inventory of every file under `big-raw-files`, prepared September 5, 2026.
+Prepared September 5, 2026. Covers every file in `big-raw-files`; originals remain unchanged.
 
-**Review status:** File metadata and exact duplicates have been checked. Video content and audio have not been reviewed; shot descriptions, selects, and in/out points remain to be logged. Folder names are organizational labels, not verified prototype identities.
+**223 files:** 127 video files (112 unique), 82 images and 14 camera RAW files. Total video runtime **02:05:29.3**; excluding exact duplicate videos **01:58:02.4**. **21 exact duplicate copies** are cross-referenced by SHA-256.
 
-**Files:** 223 total: 127 videos, 82 images, 14 camera RAW photos. Video runtime including duplicate copies: 02:05:29. Exact duplicate copies: 21.
+**Review basis:** Three frames per unique video were visually reviewed at approximately 15%, 50% and 85% of its duration. All unique JPEG/PNG images were reviewed in contact sheets. RAW entries reference their matching JPEG, rather than claiming a RAW review. Audio has not been listened to or transcribed. This is a visual clip log, not a continuous-action review or final edit decision list. Suggested uses are editorial judgments; sampled frames alone do not establish motor activation, foot-lift performance, discomfort, or sensor timing.
 
-Media links work in the local workspace. Raw media may not be available on GitHub. Missing metadata is shown as —. Dates in the JSON inventory are Windows-reported media metadata and are not independently verified recording dates.
+Times below are elapsed source times, not embedded camera timecode. Preview times are navigation cues, not selected in/out points. Full decimal durations and original metadata remain in [raw-media-inventory.json](raw-media-inventory.json). Folder names are preserved as source organization; they do not independently verify prototype identity.
 
-## Folder Index
+## Start with these shots
 
-| Folder | Files | Videos | Video runtime |
+| Story beat | Clip | Where to look | Suggested use |
+|---|---|---|---|
+| Early elastic mechanism | R007 · [00-proto/C0931.MP4](../big-raw-files/00-proto/C0931.MP4) | 00:00:10.0 | Top-down hooks and elastic detail; pair with R006 seated view. |
+| Early components | R023 · [00-proto/DSC03882.JPG](../big-raw-files/00-proto/DSC03882.JPG) | Still | Parts flat lay for explaining wrap, insert, hooks and loops. |
+| Drill and direct cord | R039 · [01-proto/C0946.MP4](../big-raw-files/01-proto/C0946.MP4) | 00:00:57.3 | Seated demonstration; check the continuous action before claiming lift. |
+| Redirecting the pull | R045 · [02-proto/C0952.MP4](../big-raw-files/02-proto/C0952.MP4) | 00:01:09.1 | Seated tubing test; R043 gives standing routing context. |
+| Building the wearable | R048 · [03-proto/C0955.MP4](../big-raw-files/03-proto/C0955.MP4) | 00:00:34.0 | White guide and cardboard wrap detail; R046 is the long build take. |
+| Wearable routing | R071 · [03-proto/C0980.MP4](../big-raw-files/03-proto/C0980.MP4) | 00:00:08.5 | Waist guide close-up; pair with R072 thigh guide at 12.5 s. |
+| Sensor attachment | R203 · [fsr-first-test/C1152.MP4](../big-raw-files/fsr-first-test/C1152.MP4) | 00:00:07.5 | Taping sensor to sole; R207 at 6 s points to placement. |
+| Current assembly | R164 · [06-proto/videos/C1223.MP4](../big-raw-files/06-proto/videos/C1223.MP4) | 00:00:17.3 | Wide device overview, candidate opening/ending setup shot. |
+| Motor detail | R168 · [06-proto/videos/C1227.MP4](../big-raw-files/06-proto/videos/C1227.MP4) | 00:00:04.3 | Tight spool and orange marker insert; review motion continuously. |
+| Shoe connection | R166 · [06-proto/videos/C1225.MP4](../big-raw-files/06-proto/videos/C1225.MP4) | 00:00:06.3 | Clasp and cord at shoelaces. |
+| Troubleshooting detail | R161 · [06-proto/videos/C1220.MP4](../big-raw-files/06-proto/videos/C1220.MP4) | 00:00:04.3 | Colored markers on line/housing; illustrates where to observe movement. |
+| Sensor layout | R178 · [06-proto/videos/C1237.MP4](../big-raw-files/06-proto/videos/C1237.MP4) | 00:00:05.5 | Full sole and wired sensor placement. |
+| Controller | R175 · [06-proto/videos/C1234.MP4](../big-raw-files/06-proto/videos/C1234.MP4) | 00:00:02.8 | Controller LEDs and USB cable. |
+| Signal recording | R222 · [fsr-first-test/Recording 2026-08-14 170258.mp4](../big-raw-files/fsr-first-test/Recording%202026-08-14%20170258.mp4) | 00:01:02.3 | Unobstructed graph sample; check labels and test context at full size. |
+
+## Coverage and edit notes
+
+- There is coverage for the elastic mechanism, drill/cord, cable routing, wearable assembly, sensors, electronics and motor detail. Construction and detail shots can support the existing story outline.
+- No reviewed sample establishes the personal motivation story or a definitive measured result. Those are not marked as captured evidence.
+- `04-proto-motor` and `05-proto` share 15 identical video files and six identical photos. Use the referenced originals once; the nine additional `05-proto` videos are separate assets.
+- `china` contains no files in this inventory. No clips from it are omitted.
+- Review source playback and audio when setting final in/out points. R223 has an app window over the graph in its early sample; R162 is largely occluded. Similar-looking takes are retained unless their file hashes match.
+
+## Folder index
+
+| Folder | Videos | Other assets | Video duration incl. copies |
 |---|---:|---:|---|
-| 00-proto | 35 | 7 | 00:04:25 |
-| 01-proto | 4 | 4 | 00:04:31 |
-| 02-proto | 6 | 6 | 00:11:28 |
-| 03-proto | 28 | 28 | 01:00:10 |
-| 04-proto-motor | 21 | 15 | 00:07:27 |
-| 05-proto | 30 | 24 | 00:11:30 |
-| 06-proto | 56 | 27 | 00:08:30 |
-| electronics | 16 | 0 | 00:00:00 |
-| fsr-first-test | 27 | 16 | 00:17:29 |
+| 00-proto | 7 | 28 | 00:04:25.3 |
+| 01-proto | 4 | 0 | 00:04:30.8 |
+| 02-proto | 6 | 0 | 00:11:28.2 |
+| 03-proto | 28 | 0 | 01:00:09.6 |
+| 04-proto-motor | 15 | 6 | 00:07:26.9 |
+| 05-proto | 24 | 6 | 00:11:29.7 |
+| 06-proto | 27 | 29 | 00:08:30.0 |
+| electronics | 0 | 16 | 00:00:00.0 |
+| fsr-first-test | 16 | 11 | 00:17:28.8 |
 
-## How to Finish the Editorial Log
+## Preview sheets
 
-Watch each unique video and fill its review row with what is visible, the actual prototype, useful in/out timestamps, audio quality, and where it belongs in the story. Use HH:MM:SS for source timestamps. For stills, describe the image and intended use. Duplicate references identify identical file bytes, confirmed with SHA-256; no files were deleted.
+Video frames: [page-01](clip-previews/page-01.jpg) · [page-02](clip-previews/page-02.jpg) · [page-03](clip-previews/page-03.jpg) · [page-04](clip-previews/page-04.jpg) · [page-05](clip-previews/page-05.jpg) · [page-06](clip-previews/page-06.jpg) · [page-07](clip-previews/page-07.jpg) · [page-08](clip-previews/page-08.jpg) · [page-09](clip-previews/page-09.jpg) · [page-10](clip-previews/page-10.jpg) · [page-11](clip-previews/page-11.jpg) · [page-12](clip-previews/page-12.jpg) · [page-13](clip-previews/page-13.jpg) · [page-14](clip-previews/page-14.jpg)
 
-Suggested story beats: opening / motivation / elastic lift / direct cord / cable routing / wearable fit / sensors and motor / current obstacle / next experiment. Do not assign an experiment solely from the raw folder number.
+Stills: [stills-01](clip-previews/stills-01.jpg) · [stills-02](clip-previews/stills-02.jpg) · [stills-03](clip-previews/stills-03.jpg) · [stills-04](clip-previews/stills-04.jpg) · [stills-05](clip-previews/stills-05.jpg)
 
 ## 00-proto
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R001 | [C0923.MP4](../big-raw-files/00-proto/C0923.MP4) | Video | 00:00:24 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R002 | [C0924.MP4](../big-raw-files/00-proto/C0924.MP4) | Video | 00:00:23 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R003 | [C0925.MP4](../big-raw-files/00-proto/C0925.MP4) | Video | 00:00:45 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R004 | [C0926.MP4](../big-raw-files/00-proto/C0926.MP4) | Video | 00:00:25 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R005 | [C0928.MP4](../big-raw-files/00-proto/C0928.MP4) | Video | 00:01:12 | 3840 × 2160 | 29.97 | 576.3 | — |
-| R006 | [C0929.MP4](../big-raw-files/00-proto/C0929.MP4) | Video | 00:00:58 | 3840 × 2160 | 29.97 | 448.3 | — |
-| R007 | [C0931.MP4](../big-raw-files/00-proto/C0931.MP4) | Video | 00:00:20 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R008 | [DSC03862.JPG](../big-raw-files/00-proto/DSC03862.JPG) | Image | — | 7008 × 4672 | — | 5.9 | — |
-| R009 | [DSC03868.JPG](../big-raw-files/00-proto/DSC03868.JPG) | Image | — | 7008 × 4672 | — | 4.9 | — |
-| R010 | [DSC03869.JPG](../big-raw-files/00-proto/DSC03869.JPG) | Image | — | 4672 × 7008 | — | 5.0 | — |
-| R011 | [DSC03870.JPG](../big-raw-files/00-proto/DSC03870.JPG) | Image | — | 7008 × 4672 | — | 4.9 | — |
-| R012 | [DSC03871.JPG](../big-raw-files/00-proto/DSC03871.JPG) | Image | — | 7008 × 4672 | — | 4.9 | — |
-| R013 | [DSC03872.JPG](../big-raw-files/00-proto/DSC03872.JPG) | Image | — | 7008 × 4672 | — | 4.7 | — |
-| R014 | [DSC03873.JPG](../big-raw-files/00-proto/DSC03873.JPG) | Image | — | 7008 × 4672 | — | 6.8 | — |
-| R015 | [DSC03874.JPG](../big-raw-files/00-proto/DSC03874.JPG) | Image | — | 4672 × 7008 | — | 6.6 | — |
-| R016 | [DSC03875.JPG](../big-raw-files/00-proto/DSC03875.JPG) | Image | — | 7008 × 4672 | — | 6.5 | — |
-| R017 | [DSC03876.JPG](../big-raw-files/00-proto/DSC03876.JPG) | Image | — | 4672 × 7008 | — | 5.6 | — |
-| R018 | [DSC03877.JPG](../big-raw-files/00-proto/DSC03877.JPG) | Image | — | 7008 × 4672 | — | 5.7 | — |
-| R019 | [DSC03878.JPG](../big-raw-files/00-proto/DSC03878.JPG) | Image | — | 7008 × 4672 | — | 6.3 | — |
-| R020 | [DSC03879.JPG](../big-raw-files/00-proto/DSC03879.JPG) | Image | — | 7008 × 4672 | — | 5.1 | — |
-| R021 | [DSC03880.JPG](../big-raw-files/00-proto/DSC03880.JPG) | Image | — | 7008 × 4672 | — | 6.2 | — |
-| R022 | [DSC03881.JPG](../big-raw-files/00-proto/DSC03881.JPG) | Image | — | 7008 × 4672 | — | 5.1 | — |
-| R023 | [DSC03882.JPG](../big-raw-files/00-proto/DSC03882.JPG) | Image | — | 7008 × 4672 | — | 6.0 | — |
-| R024 | [DSC03883.JPG](../big-raw-files/00-proto/DSC03883.JPG) | Image | — | 7008 × 4672 | — | 5.5 | — |
-| R025 | [DSC03884.JPG](../big-raw-files/00-proto/DSC03884.JPG) | Image | — | 7008 × 4672 | — | 6.4 | — |
-| R026 | [DSC03885.JPG](../big-raw-files/00-proto/DSC03885.JPG) | Image | — | 7008 × 4672 | — | 6.2 | — |
-| R027 | [DSC03886.JPG](../big-raw-files/00-proto/DSC03886.JPG) | Image | — | 7008 × 4672 | — | 6.1 | — |
-| R028 | [DSC03887.JPG](../big-raw-files/00-proto/DSC03887.JPG) | Image | — | 7008 × 4672 | — | 6.6 | — |
-| R029 | [DSC03888.JPG](../big-raw-files/00-proto/DSC03888.JPG) | Image | — | 7008 × 4672 | — | 6.4 | — |
-| R030 | [DSC03889.JPG](../big-raw-files/00-proto/DSC03889.JPG) | Image | — | 7008 × 4672 | — | 7.4 | — |
-| R031 | [DSC03890.JPG](../big-raw-files/00-proto/DSC03890.JPG) | Image | — | 7008 × 4672 | — | 7.5 | — |
-| R032 | [DSC03891.JPG](../big-raw-files/00-proto/DSC03891.JPG) | Image | — | 7008 × 4672 | — | 7.1 | — |
-| R033 | [DSC03892.JPG](../big-raw-files/00-proto/DSC03892.JPG) | Image | — | 7008 × 4672 | — | 8.8 | — |
-| R034 | [DSC03893.JPG](../big-raw-files/00-proto/DSC03893.JPG) | Image | — | 7008 × 4672 | — | 6.5 | — |
-| R035 | [DSC03894.JPG](../big-raw-files/00-proto/DSC03894.JPG) | Image | — | 7008 × 4672 | — | 7.3 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R001 | Not reviewed | — | — | — |
-| R002 | Not reviewed | — | — | — |
-| R003 | Not reviewed | — | — | — |
-| R004 | Not reviewed | — | — | — |
-| R005 | Not reviewed | — | — | — |
-| R006 | Not reviewed | — | — | — |
-| R007 | Not reviewed | — | — | — |
-| R008 | Not reviewed | — | — | — |
-| R009 | Not reviewed | — | — | — |
-| R010 | Not reviewed | — | — | — |
-| R011 | Not reviewed | — | — | — |
-| R012 | Not reviewed | — | — | — |
-| R013 | Not reviewed | — | — | — |
-| R014 | Not reviewed | — | — | — |
-| R015 | Not reviewed | — | — | — |
-| R016 | Not reviewed | — | — | — |
-| R017 | Not reviewed | — | — | — |
-| R018 | Not reviewed | — | — | — |
-| R019 | Not reviewed | — | — | — |
-| R020 | Not reviewed | — | — | — |
-| R021 | Not reviewed | — | — | — |
-| R022 | Not reviewed | — | — | — |
-| R023 | Not reviewed | — | — | — |
-| R024 | Not reviewed | — | — | — |
-| R025 | Not reviewed | — | — | — |
-| R026 | Not reviewed | — | — | — |
-| R027 | Not reviewed | — | — | — |
-| R028 | Not reviewed | — | — | — |
-| R029 | Not reviewed | — | — | — |
-| R030 | Not reviewed | — | — | — |
-| R031 | Not reviewed | — | — | — |
-| R032 | Not reviewed | — | — | — |
-| R033 | Not reviewed | — | — | — |
-| R034 | Not reviewed | — | — | — |
-| R035 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R001** · [00-proto/C0923.MP4](../big-raw-files/00-proto/C0923.MP4) | 00:00:23.5 · 3840 × 2160 · 29.97 fps | Close-up of black wrap and sewn pocket; useful component introduction. | 00:00:03.5 / 00:00:11.8 / 00:00:20.0 · [frames](clip-previews/R001.jpg) |
+| **R002** · [00-proto/C0924.MP4](../big-raw-files/00-proto/C0924.MP4) | 00:00:22.5 · 3840 × 2160 · 29.97 fps | White shaped insert held toward camera; final sample is obscured by a hand. Favor early detail. | 00:00:03.4 / 00:00:11.3 / 00:00:19.1 · [frames](clip-previews/R002.jpg) |
+| **R003** · [00-proto/C0925.MP4](../big-raw-files/00-proto/C0925.MP4) | 00:00:44.5 · 3840 × 2160 · 29.97 fps | Insert and pocket assembly close-ups; useful construction explanation. | 00:00:06.7 / 00:00:22.3 / 00:00:37.9 · [frames](clip-previews/R003.jpg) |
+| **R004** · [00-proto/C0926.MP4](../big-raw-files/00-proto/C0926.MP4) | 00:00:25.0 · 3840 × 2160 · 29.97 fps | White insert positioned in black wrap pocket; useful assembly detail. | 00:00:03.8 / 00:00:12.5 / 00:00:21.3 · [frames](clip-previews/R004.jpg) |
+| **R005** · [00-proto/C0928.MP4](../big-raw-files/00-proto/C0928.MP4) | 00:01:12.1 · 3840 × 2160 · 29.97 fps | Wide lower-body view wearing elastic shoe attachment; standing and seated positions. | 00:00:10.8 / 00:00:36.0 / 00:01:01.3 · [frames](clip-previews/R005.jpg) |
+| **R006** · [00-proto/C0929.MP4](../big-raw-files/00-proto/C0929.MP4) | 00:00:57.6 · 3840 × 2160 · 29.97 fps | Seated front and side views of shoe and shin attachment; candidate early-test sequence. | 00:00:08.6 / 00:00:28.8 / 00:00:48.9 · [frames](clip-previews/R006.jpg) |
+| **R007** · [00-proto/C0931.MP4](../big-raw-files/00-proto/C0931.MP4) | 00:00:20.0 · 3840 × 2160 · 29.97 fps | Top-down close-up pointing to elastic links and shin attachment; strong mechanism detail. | 00:00:03.0 / 00:00:10.0 / 00:00:17.0 · [frames](clip-previews/R007.jpg) |
+| **R008** · [00-proto/DSC03862.JPG](../big-raw-files/00-proto/DSC03862.JPG) | Image · 7008 × 4672 | Top-down worn elastic shoe-lift assembly; whole mechanism. | Still visually reviewed |
+| **R009** · [00-proto/DSC03868.JPG](../big-raw-files/00-proto/DSC03868.JPG) | Image · 7008 × 4672 | Close-up white hooks and black shin wrap. | Still visually reviewed |
+| **R010** · [00-proto/DSC03869.JPG](../big-raw-files/00-proto/DSC03869.JPG) | Image · 4672 × 7008 | Portrait view of shoe and shin assembly. | Still visually reviewed |
+| **R011** · [00-proto/DSC03870.JPG](../big-raw-files/00-proto/DSC03870.JPG) | Image · 7008 × 4672 | Close hooks, elastic and shin wrap; alternate. | Still visually reviewed |
+| **R012** · [00-proto/DSC03871.JPG](../big-raw-files/00-proto/DSC03871.JPG) | Image · 7008 × 4672 | Tight hook/strap attachment detail. | Still visually reviewed |
+| **R013** · [00-proto/DSC03872.JPG](../big-raw-files/00-proto/DSC03872.JPG) | Image · 7008 × 4672 | Tight white hooks and wrap seam detail. | Still visually reviewed |
+| **R014** · [00-proto/DSC03873.JPG](../big-raw-files/00-proto/DSC03873.JPG) | Image · 7008 × 4672 | Side view of extended leg and elastic shoe attachment. | Still visually reviewed |
+| **R015** · [00-proto/DSC03874.JPG](../big-raw-files/00-proto/DSC03874.JPG) | Image · 4672 × 7008 | Portrait bent-leg pose with worn assembly. | Still visually reviewed |
+| **R016** · [00-proto/DSC03875.JPG](../big-raw-files/00-proto/DSC03875.JPG) | Image · 7008 × 4672 | Side profile of shoe and shin assembly against board. | Still visually reviewed |
+| **R017** · [00-proto/DSC03876.JPG](../big-raw-files/00-proto/DSC03876.JPG) | Image · 4672 × 7008 | Portrait shoe/shin assembly against board. | Still visually reviewed |
+| **R018** · [00-proto/DSC03877.JPG](../big-raw-files/00-proto/DSC03877.JPG) | Image · 7008 × 4672 | Clean side profile showing elastic links between shin and shoe. | Still visually reviewed |
+| **R019** · [00-proto/DSC03878.JPG](../big-raw-files/00-proto/DSC03878.JPG) | Image · 7008 × 4672 | Alternate side profile of elastic attachment. | Still visually reviewed |
+| **R020** · [00-proto/DSC03879.JPG](../big-raw-files/00-proto/DSC03879.JPG) | Image · 7008 × 4672 | Bare shin with visible surface indentation; do not infer pain or injury from photo. | Still visually reviewed |
+| **R021** · [00-proto/DSC03880.JPG](../big-raw-files/00-proto/DSC03880.JPG) | Image · 7008 × 4672 | Flat lay of wrap, insert, straps, hooks and elastic loops. | Still visually reviewed |
+| **R022** · [00-proto/DSC03881.JPG](../big-raw-files/00-proto/DSC03881.JPG) | Image · 7008 × 4672 | Soft/blurred component flat lay; favor sharper alternatives. | Still visually reviewed |
+| **R023** · [00-proto/DSC03882.JPG](../big-raw-files/00-proto/DSC03882.JPG) | Image · 7008 × 4672 | Component flat lay with all early-prototype parts. | Still visually reviewed |
+| **R024** · [00-proto/DSC03883.JPG](../big-raw-files/00-proto/DSC03883.JPG) | Image · 7008 × 4672 | Component flat lay, alternate framing. | Still visually reviewed |
+| **R025** · [00-proto/DSC03884.JPG](../big-raw-files/00-proto/DSC03884.JPG) | Image · 7008 × 4672 | Component flat lay, alternate framing. | Still visually reviewed |
+| **R026** · [00-proto/DSC03885.JPG](../big-raw-files/00-proto/DSC03885.JPG) | Image · 7008 × 4672 | Component flat lay, alternate framing. | Still visually reviewed |
+| **R027** · [00-proto/DSC03886.JPG](../big-raw-files/00-proto/DSC03886.JPG) | Image · 7008 × 4672 | Component flat lay, alternate framing. | Still visually reviewed |
+| **R028** · [00-proto/DSC03887.JPG](../big-raw-files/00-proto/DSC03887.JPG) | Image · 7008 × 4672 | Component flat lay, alternate framing. | Still visually reviewed |
+| **R029** · [00-proto/DSC03888.JPG](../big-raw-files/00-proto/DSC03888.JPG) | Image · 7008 × 4672 | Black wrap with pocket, isolated component. | Still visually reviewed |
+| **R030** · [00-proto/DSC03889.JPG](../big-raw-files/00-proto/DSC03889.JPG) | Image · 7008 × 4672 | Reverse side of black wrap with stitching. | Still visually reviewed |
+| **R031** · [00-proto/DSC03890.JPG](../big-raw-files/00-proto/DSC03890.JPG) | Image · 7008 × 4672 | Two black fastening straps. | Still visually reviewed |
+| **R032** · [00-proto/DSC03891.JPG](../big-raw-files/00-proto/DSC03891.JPG) | Image · 7008 × 4672 | White shaped insert, isolated. | Still visually reviewed |
+| **R033** · [00-proto/DSC03892.JPG](../big-raw-files/00-proto/DSC03892.JPG) | Image · 7008 × 4672 | White insert, reverse/alternate view. | Still visually reviewed |
+| **R034** · [00-proto/DSC03893.JPG](../big-raw-files/00-proto/DSC03893.JPG) | Image · 7008 × 4672 | Two white S-shaped hooks. | Still visually reviewed |
+| **R035** · [00-proto/DSC03894.JPG](../big-raw-files/00-proto/DSC03894.JPG) | Image · 7008 × 4672 | Two black elastic loops. | Still visually reviewed |
 
 ## 01-proto
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R036 | [C0943.MP4](../big-raw-files/01-proto/C0943.MP4) | Video | 00:01:52 | 3840 × 2160 | 29.97 | 896.3 | — |
-| R037 | [C0944.MP4](../big-raw-files/01-proto/C0944.MP4) | Video | 00:00:19 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R038 | [C0945.MP4](../big-raw-files/01-proto/C0945.MP4) | Video | 00:00:26 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R039 | [C0946.MP4](../big-raw-files/01-proto/C0946.MP4) | Video | 00:01:55 | 3840 × 2160 | 29.97 | 896.3 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R036 | Not reviewed | — | — | — |
-| R037 | Not reviewed | — | — | — |
-| R038 | Not reviewed | — | — | — |
-| R039 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R036** · [01-proto/C0943.MP4](../big-raw-files/01-proto/C0943.MP4) | 00:01:51.6 · 3840 × 2160 · 29.97 fps | Drill and cord shown, then standing setup; candidate introduction to powered pull. | 00:00:16.7 / 00:00:55.8 / 00:01:34.9 · [frames](clip-previews/R036.jpg) |
+| **R037** · [01-proto/C0944.MP4](../big-raw-files/01-proto/C0944.MP4) | 00:00:18.5 · 3840 × 2160 · 29.97 fps | Standing front view holding drill with cord running to shoe. | 00:00:02.8 / 00:00:09.3 / 00:00:15.7 · [frames](clip-previews/R037.jpg) |
+| **R038** · [01-proto/C0945.MP4](../big-raw-files/01-proto/C0945.MP4) | 00:00:26.0 · 3840 × 2160 · 29.97 fps | Standing side view with drill and cord; useful routing angle. | 00:00:03.9 / 00:00:13.0 / 00:00:22.1 · [frames](clip-previews/R038.jpg) |
+| **R039** · [01-proto/C0946.MP4](../big-raw-files/01-proto/C0946.MP4) | 00:01:54.6 · 3840 × 2160 · 29.97 fps | Seated drill-and-cord test with shoe position changing across samples; candidate demonstration, verify continuous action. | 00:00:17.2 / 00:00:57.3 / 00:01:37.4 · [frames](clip-previews/R039.jpg) |
 
 ## 02-proto
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R040 | [C0947.MP4](../big-raw-files/02-proto/C0947.MP4) | Video | 00:02:45 | 3840 × 2160 | 29.97 | 1280.3 | — |
-| R041 | [C0948.MP4](../big-raw-files/02-proto/C0948.MP4) | Video | 00:02:08 | 3840 × 2160 | 29.97 | 960.3 | — |
-| R042 | [C0949.MP4](../big-raw-files/02-proto/C0949.MP4) | Video | 00:02:26 | 3840 × 2160 | 29.97 | 1152.3 | — |
-| R043 | [C0950.MP4](../big-raw-files/02-proto/C0950.MP4) | Video | 00:00:48 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R044 | [C0951.MP4](../big-raw-files/02-proto/C0951.MP4) | Video | 00:01:04 | 3840 × 2160 | 29.97 | 512.3 | — |
-| R045 | [C0952.MP4](../big-raw-files/02-proto/C0952.MP4) | Video | 00:02:18 | 3840 × 2160 | 29.97 | 1088.3 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R040 | Not reviewed | — | — | — |
-| R041 | Not reviewed | — | — | — |
-| R042 | Not reviewed | — | — | — |
-| R043 | Not reviewed | — | — | — |
-| R044 | Not reviewed | — | — | — |
-| R045 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R040** · [02-proto/C0947.MP4](../big-raw-files/02-proto/C0947.MP4) | 00:02:44.7 · 3840 × 2160 · 29.97 fps | Desk assembly: spool of line, tubing, scissors and threading work; build montage. | 00:00:24.7 / 00:01:22.3 / 00:02:20.0 · [frames](clip-previews/R040.jpg) |
+| **R041** · [02-proto/C0948.MP4](../big-raw-files/02-proto/C0948.MP4) | 00:02:07.6 · 3840 × 2160 · 29.97 fps | Standing beside desk handling tubing and line; setup/assembly coverage. | 00:00:19.1 / 00:01:03.8 / 00:01:48.5 · [frames](clip-previews/R041.jpg) |
+| **R042** · [02-proto/C0949.MP4](../big-raw-files/02-proto/C0949.MP4) | 00:02:26.1 · 3840 × 2160 · 29.97 fps | Attaching line near shoelaces, then standing with tubing; connection detail. | 00:00:21.9 / 00:01:13.1 / 00:02:04.2 · [frames](clip-previews/R042.jpg) |
+| **R043** · [02-proto/C0950.MP4](../big-raw-files/02-proto/C0950.MP4) | 00:00:48.0 · 3840 × 2160 · 29.97 fps | Wide standing demonstration holding curved tubing, front and side angles; routing overview. | 00:00:07.2 / 00:00:24.0 / 00:00:40.8 · [frames](clip-previews/R043.jpg) |
+| **R044** · [02-proto/C0951.MP4](../big-raw-files/02-proto/C0951.MP4) | 00:01:03.6 · 3840 × 2160 · 29.97 fps | Wide front/side tubing-and-shoe demonstration; alternate routing take. | 00:00:09.5 / 00:00:31.8 / 00:00:54.0 · [frames](clip-previews/R044.jpg) |
+| **R045** · [02-proto/C0952.MP4](../big-raw-files/02-proto/C0952.MP4) | 00:02:18.1 · 3840 × 2160 · 29.97 fps | Leg routing detail followed by seated front/side tube-and-shoe test; candidate demonstration. | 00:00:20.7 / 00:01:09.1 / 00:01:57.4 · [frames](clip-previews/R045.jpg) |
 
 ## 03-proto
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R046 | [C0953.MP4](../big-raw-files/03-proto/C0953.MP4) | Video | 00:27:05 | 3840 × 2160 | 29.97 | 12224.8 | — |
-| R047 | [C0954.MP4](../big-raw-files/03-proto/C0954.MP4) | Video | 00:00:44 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R048 | [C0955.MP4](../big-raw-files/03-proto/C0955.MP4) | Video | 00:00:40 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R049 | [C0956.MP4](../big-raw-files/03-proto/C0956.MP4) | Video | 00:07:56 | 3840 × 2160 | 29.97 | 3584.4 | — |
-| R050 | [C0957.MP4](../big-raw-files/03-proto/C0957.MP4) | Video | 00:01:13 | 3840 × 2160 | 29.97 | 576.3 | — |
-| R051 | [C0958.MP4](../big-raw-files/03-proto/C0958.MP4) | Video | 00:00:33 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R052 | [C0959.MP4](../big-raw-files/03-proto/C0959.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R053 | [C0960.MP4](../big-raw-files/03-proto/C0960.MP4) | Video | 00:00:17 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R054 | [C0961.MP4](../big-raw-files/03-proto/C0961.MP4) | Video | 00:00:38 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R055 | [C0962.MP4](../big-raw-files/03-proto/C0962.MP4) | Video | 00:00:15 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R056 | [C0963.MP4](../big-raw-files/03-proto/C0963.MP4) | Video | 00:00:17 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R057 | [C0964.MP4](../big-raw-files/03-proto/C0964.MP4) | Video | 00:07:14 | 3840 × 2160 | 29.97 | 3264.4 | — |
-| R058 | [C0966.MP4](../big-raw-files/03-proto/C0966.MP4) | Video | 00:01:28 | 3840 × 2160 | 29.97 | 704.3 | — |
-| R059 | [C0967.MP4](../big-raw-files/03-proto/C0967.MP4) | Video | 00:00:27 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R060 | [C0968.MP4](../big-raw-files/03-proto/C0968.MP4) | Video | 00:00:38 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R061 | [C0969.MP4](../big-raw-files/03-proto/C0969.MP4) | Video | 00:00:28 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R062 | [C0971.MP4](../big-raw-files/03-proto/C0971.MP4) | Video | 00:00:48 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R063 | [C0972.MP4](../big-raw-files/03-proto/C0972.MP4) | Video | 00:01:33 | 3840 × 2160 | 29.97 | 704.3 | — |
-| R064 | [C0973.MP4](../big-raw-files/03-proto/C0973.MP4) | Video | 00:00:29 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R065 | [C0974.MP4](../big-raw-files/03-proto/C0974.MP4) | Video | 00:00:40 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R066 | [C0975.MP4](../big-raw-files/03-proto/C0975.MP4) | Video | 00:01:17 | 3840 × 2160 | 29.97 | 576.3 | — |
-| R067 | [C0976.MP4](../big-raw-files/03-proto/C0976.MP4) | Video | 00:00:40 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R068 | [C0977.MP4](../big-raw-files/03-proto/C0977.MP4) | Video | 00:01:19 | 3840 × 2160 | 29.97 | 640.3 | — |
-| R069 | [C0978.MP4](../big-raw-files/03-proto/C0978.MP4) | Video | 00:00:43 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R070 | [C0979.MP4](../big-raw-files/03-proto/C0979.MP4) | Video | 00:01:16 | 3840 × 2160 | 29.97 | 576.3 | — |
-| R071 | [C0980.MP4](../big-raw-files/03-proto/C0980.MP4) | Video | 00:00:17 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R072 | [C0981.MP4](../big-raw-files/03-proto/C0981.MP4) | Video | 00:00:25 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R073 | [C0983.MP4](../big-raw-files/03-proto/C0983.MP4) | Video | 00:00:42 | 3840 × 2160 | 29.97 | 320.3 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R046 | Not reviewed | — | — | — |
-| R047 | Not reviewed | — | — | — |
-| R048 | Not reviewed | — | — | — |
-| R049 | Not reviewed | — | — | — |
-| R050 | Not reviewed | — | — | — |
-| R051 | Not reviewed | — | — | — |
-| R052 | Not reviewed | — | — | — |
-| R053 | Not reviewed | — | — | — |
-| R054 | Not reviewed | — | — | — |
-| R055 | Not reviewed | — | — | — |
-| R056 | Not reviewed | — | — | — |
-| R057 | Not reviewed | — | — | — |
-| R058 | Not reviewed | — | — | — |
-| R059 | Not reviewed | — | — | — |
-| R060 | Not reviewed | — | — | — |
-| R061 | Not reviewed | — | — | — |
-| R062 | Not reviewed | — | — | — |
-| R063 | Not reviewed | — | — | — |
-| R064 | Not reviewed | — | — | — |
-| R065 | Not reviewed | — | — | — |
-| R066 | Not reviewed | — | — | — |
-| R067 | Not reviewed | — | — | — |
-| R068 | Not reviewed | — | — | — |
-| R069 | Not reviewed | — | — | — |
-| R070 | Not reviewed | — | — | — |
-| R071 | Not reviewed | — | — | — |
-| R072 | Not reviewed | — | — | — |
-| R073 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R046** · [03-proto/C0953.MP4](../big-raw-files/03-proto/C0953.MP4) | 00:27:04.6 · 3840 × 2160 · 29.97 fps | Long workshop build take: cutting and assembling cardboard wrap with white guide; montage source. | 00:04:03.7 / 00:13:32.3 / 00:23:00.9 · [frames](clip-previews/R046.jpg) |
+| **R047** · [03-proto/C0954.MP4](../big-raw-files/03-proto/C0954.MP4) | 00:00:44.0 · 3840 × 2160 · 29.97 fps | Cardboard wrap held open to show shape and fasteners; component explanation. | 00:00:06.6 / 00:00:22.0 / 00:00:37.4 · [frames](clip-previews/R047.jpg) |
+| **R048** · [03-proto/C0955.MP4](../big-raw-files/03-proto/C0955.MP4) | 00:00:40.0 · 3840 × 2160 · 29.97 fps | Close-up rotating wrap and white cable guide; strong detail shot. | 00:00:06.0 / 00:00:20.0 / 00:00:34.0 · [frames](clip-previews/R048.jpg) |
+| **R049** · [03-proto/C0956.MP4](../big-raw-files/03-proto/C0956.MP4) | 00:07:56.0 · 3840 × 2160 · 29.97 fps | Workshop adjustment of cardboard wrap and fasteners; build montage. | 00:01:11.4 / 00:03:58.0 / 00:06:44.6 · [frames](clip-previews/R049.jpg) |
+| **R050** · [03-proto/C0957.MP4](../big-raw-files/03-proto/C0957.MP4) | 00:01:13.1 · 3840 × 2160 · 29.97 fps | Close cutting/trimming view of marked cardboard wrap; useful fabrication detail. | 00:00:11.0 / 00:00:36.5 / 00:01:02.1 · [frames](clip-previews/R050.jpg) |
+| **R051** · [03-proto/C0958.MP4](../big-raw-files/03-proto/C0958.MP4) | 00:00:33.0 · 3840 × 2160 · 29.97 fps | Thigh wrap worn above knee; front and angled fit views. | 00:00:05.0 / 00:00:16.5 / 00:00:28.1 · [frames](clip-previews/R051.jpg) |
+| **R052** · [03-proto/C0959.MP4](../big-raw-files/03-proto/C0959.MP4) | 00:00:13.0 · 3840 × 2160 · 29.97 fps | Wide standing view wearing thigh wrap; brief fit coverage. | 00:00:02.0 / 00:00:06.5 / 00:00:11.1 · [frames](clip-previews/R052.jpg) |
+| **R053** · [03-proto/C0960.MP4](../big-raw-files/03-proto/C0960.MP4) | 00:00:16.5 · 3840 × 2160 · 29.97 fps | Front lower-body view wearing thigh wrap; alternate fit coverage. | 00:00:02.5 / 00:00:08.3 / 00:00:14.0 · [frames](clip-previews/R053.jpg) |
+| **R054** · [03-proto/C0961.MP4](../big-raw-files/03-proto/C0961.MP4) | 00:00:37.5 · 3840 × 2160 · 29.97 fps | Tubing routed through thigh guide, handled while standing; mechanism overview. | 00:00:05.6 / 00:00:18.8 / 00:00:31.9 · [frames](clip-previews/R054.jpg) |
+| **R055** · [03-proto/C0962.MP4](../big-raw-files/03-proto/C0962.MP4) | 00:00:14.5 · 3840 × 2160 · 29.97 fps | Waist-level close-up holding curved tubing; opening sample soft/close. | 00:00:02.2 / 00:00:07.3 / 00:00:12.3 · [frames](clip-previews/R055.jpg) |
+| **R056** · [03-proto/C0963.MP4](../big-raw-files/03-proto/C0963.MP4) | 00:00:16.5 · 3840 × 2160 · 29.97 fps | Waist-level tubing handling; alternate routing detail. | 00:00:02.5 / 00:00:08.3 / 00:00:14.0 · [frames](clip-previews/R056.jpg) |
+| **R057** · [03-proto/C0964.MP4](../big-raw-files/03-proto/C0964.MP4) | 00:07:14.4 · 3840 × 2160 · 29.97 fps | Long floor-level cardboard cutting and belt construction; montage source. | 00:01:05.2 / 00:03:37.2 / 00:06:09.3 · [frames](clip-previews/R057.jpg) |
+| **R058** · [03-proto/C0966.MP4](../big-raw-files/03-proto/C0966.MP4) | 00:01:28.1 · 3840 × 2160 · 29.97 fps | Fitting cardboard waist belt, front/side views; wearable assembly. | 00:00:13.2 / 00:00:44.0 / 00:01:14.9 · [frames](clip-previews/R058.jpg) |
+| **R059** · [03-proto/C0967.MP4](../big-raw-files/03-proto/C0967.MP4) | 00:00:27.0 · 3840 × 2160 · 29.97 fps | Close-up attaching tubing to thigh guide; strong routing detail. | 00:00:04.1 / 00:00:13.5 / 00:00:23.0 · [frames](clip-previews/R059.jpg) |
+| **R060** · [03-proto/C0968.MP4](../big-raw-files/03-proto/C0968.MP4) | 00:00:37.5 · 3840 × 2160 · 29.97 fps | Waist-to-thigh routing demonstration, pointing down toward guide. | 00:00:05.6 / 00:00:18.8 / 00:00:31.9 · [frames](clip-previews/R060.jpg) |
+| **R061** · [03-proto/C0969.MP4](../big-raw-files/03-proto/C0969.MP4) | 00:00:27.5 · 3840 × 2160 · 29.97 fps | Holding separated belt/wrap/cable assemblies in wide view; useful parts introduction. | 00:00:04.1 / 00:00:13.8 / 00:00:23.4 · [frames](clip-previews/R061.jpg) |
+| **R062** · [03-proto/C0971.MP4](../big-raw-files/03-proto/C0971.MP4) | 00:00:47.5 · 3840 × 2160 · 29.97 fps | Wide standing setup, adjusting thigh attachment then holding pull line. | 00:00:07.1 / 00:00:23.8 / 00:00:40.4 · [frames](clip-previews/R062.jpg) |
+| **R063** · [03-proto/C0972.MP4](../big-raw-files/03-proto/C0972.MP4) | 00:01:33.1 · 3840 × 2160 · 29.97 fps | Wide standing front/side wearable demonstration; verify action in playback. | 00:00:14.0 / 00:00:46.5 / 00:01:19.1 · [frames](clip-previews/R063.jpg) |
+| **R064** · [03-proto/C0973.MP4](../big-raw-files/03-proto/C0973.MP4) | 00:00:28.5 · 3840 × 2160 · 29.97 fps | Seated manual line demonstration with full device visible. | 00:00:04.3 / 00:00:14.3 / 00:00:24.2 · [frames](clip-previews/R064.jpg) |
+| **R065** · [03-proto/C0974.MP4](../big-raw-files/03-proto/C0974.MP4) | 00:00:39.5 · 3840 × 2160 · 29.97 fps | Medium standing view pointing toward thigh cable guide. | 00:00:05.9 / 00:00:19.8 / 00:00:33.6 · [frames](clip-previews/R065.jpg) |
+| **R066** · [03-proto/C0975.MP4](../big-raw-files/03-proto/C0975.MP4) | 00:01:16.6 · 3840 × 2160 · 29.97 fps | Medium front/side wearable demonstration with pull line held at waist. | 00:00:11.5 / 00:00:38.3 / 00:01:05.1 · [frames](clip-previews/R066.jpg) |
+| **R067** · [03-proto/C0976.MP4](../big-raw-files/03-proto/C0976.MP4) | 00:00:39.5 · 3840 × 2160 · 29.97 fps | Bending knee and adjusting thigh wrap; candidate fit-limit illustration, no discomfort inferred. | 00:00:05.9 / 00:00:19.8 / 00:00:33.6 · [frames](clip-previews/R067.jpg) |
+| **R068** · [03-proto/C0977.MP4](../big-raw-files/03-proto/C0977.MP4) | 00:01:19.1 · 3840 × 2160 · 29.97 fps | Seated front/side manual pull demonstration; useful comparison angles. | 00:00:11.9 / 00:00:39.5 / 00:01:07.2 · [frames](clip-previews/R068.jpg) |
+| **R069** · [03-proto/C0978.MP4](../big-raw-files/03-proto/C0978.MP4) | 00:00:43.0 · 3840 × 2160 · 29.97 fps | Lower-body front/side views of shoe and thigh routing. | 00:00:06.5 / 00:00:21.5 / 00:00:36.6 · [frames](clip-previews/R069.jpg) |
+| **R070** · [03-proto/C0979.MP4](../big-raw-files/03-proto/C0979.MP4) | 00:01:15.6 · 3840 × 2160 · 29.97 fps | Wide presentation of wearable setup with bent-leg pose; audio unreviewed. | 00:00:11.3 / 00:00:37.8 / 00:01:04.2 · [frames](clip-previews/R070.jpg) |
+| **R071** · [03-proto/C0980.MP4](../big-raw-files/03-proto/C0980.MP4) | 00:00:17.0 · 3840 × 2160 · 29.97 fps | Close-up cardboard waist guide and line; strong mechanism detail. | 00:00:02.6 / 00:00:08.5 / 00:00:14.5 · [frames](clip-previews/R071.jpg) |
+| **R072** · [03-proto/C0981.MP4](../big-raw-files/03-proto/C0981.MP4) | 00:00:25.0 · 3840 × 2160 · 29.97 fps | Close-up thigh wrap and tube routing; strong mechanism detail. | 00:00:03.8 / 00:00:12.5 / 00:00:21.3 · [frames](clip-previews/R072.jpg) |
+| **R073** · [03-proto/C0983.MP4](../big-raw-files/03-proto/C0983.MP4) | 00:00:41.5 · 3840 × 2160 · 29.97 fps | Removing and holding belt/wrap assembly; overview and transition coverage. | 00:00:06.2 / 00:00:20.8 / 00:00:35.3 · [frames](clip-previews/R073.jpg) |
 
 ## 04-proto-motor
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R074 | [C1187.MP4](../big-raw-files/04-proto-motor/C1187.MP4) | Video | 00:00:21 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R075 | [C1189.MP4](../big-raw-files/04-proto-motor/C1189.MP4) | Video | 00:01:59 | 3840 × 2160 | 29.97 | 896.3 | — |
-| R076 | [C1190.MP4](../big-raw-files/04-proto-motor/C1190.MP4) | Video | 00:00:18 | 3840 × 2160 | 29.97 | 224.3 | — |
-| R077 | [C1191.MP4](../big-raw-files/04-proto-motor/C1191.MP4) | Video | 00:00:53 | 3840 × 2160 | 29.97 | 448.3 | — |
-| R078 | [C1192.MP4](../big-raw-files/04-proto-motor/C1192.MP4) | Video | 00:00:52 | 3840 × 2160 | 29.97 | 640.3 | — |
-| R079 | [C1193.MP4](../big-raw-files/04-proto-motor/C1193.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 160.3 | — |
-| R080 | [C1195.MP4](../big-raw-files/04-proto-motor/C1195.MP4) | Video | 00:00:12 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R081 | [C1196.MP4](../big-raw-files/04-proto-motor/C1196.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R082 | [C1197.MP4](../big-raw-files/04-proto-motor/C1197.MP4) | Video | 00:00:29 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R083 | [C1198.MP4](../big-raw-files/04-proto-motor/C1198.MP4) | Video | 00:00:53 | 3840 × 2160 | 29.97 | 448.3 | — |
-| R084 | [C1199.MP4](../big-raw-files/04-proto-motor/C1199.MP4) | Video | 00:00:20 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R085 | [C1200.MP4](../big-raw-files/04-proto-motor/C1200.MP4) | Video | 00:00:20 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R086 | [C1201.MP4](../big-raw-files/04-proto-motor/C1201.MP4) | Video | 00:00:09 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R087 | [C1202.MP4](../big-raw-files/04-proto-motor/C1202.MP4) | Video | 00:00:07 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R088 | [C1203.MP4](../big-raw-files/04-proto-motor/C1203.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R089 | [DSC05159.JPG](../big-raw-files/04-proto-motor/DSC05159.JPG) | Image | — | 7008 × 4672 | — | 9.1 | — |
-| R090 | [DSC05160.JPG](../big-raw-files/04-proto-motor/DSC05160.JPG) | Image | — | 7008 × 4672 | — | 10.5 | — |
-| R091 | [DSC05161.JPG](../big-raw-files/04-proto-motor/DSC05161.JPG) | Image | — | 7008 × 4672 | — | 9.5 | — |
-| R092 | [DSC05162.JPG](../big-raw-files/04-proto-motor/DSC05162.JPG) | Image | — | 7008 × 4672 | — | 9.6 | — |
-| R093 | [DSC05163.JPG](../big-raw-files/04-proto-motor/DSC05163.JPG) | Image | — | 7008 × 4672 | — | 12.0 | — |
-| R094 | [DSC05164.JPG](../big-raw-files/04-proto-motor/DSC05164.JPG) | Image | — | 7008 × 4672 | — | 12.9 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R074 | Not reviewed | — | — | — |
-| R075 | Not reviewed | — | — | — |
-| R076 | Not reviewed | — | — | — |
-| R077 | Not reviewed | — | — | — |
-| R078 | Not reviewed | — | — | — |
-| R079 | Not reviewed | — | — | — |
-| R080 | Not reviewed | — | — | — |
-| R081 | Not reviewed | — | — | — |
-| R082 | Not reviewed | — | — | — |
-| R083 | Not reviewed | — | — | — |
-| R084 | Not reviewed | — | — | — |
-| R085 | Not reviewed | — | — | — |
-| R086 | Not reviewed | — | — | — |
-| R087 | Not reviewed | — | — | — |
-| R088 | Not reviewed | — | — | — |
-| R089 | Not reviewed | — | — | — |
-| R090 | Not reviewed | — | — | — |
-| R091 | Not reviewed | — | — | — |
-| R092 | Not reviewed | — | — | — |
-| R093 | Not reviewed | — | — | — |
-| R094 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R074** · [04-proto-motor/C1187.MP4](../big-raw-files/04-proto-motor/C1187.MP4) | 00:00:20.5 · 3840 × 2160 · 29.97 fps | Wide room setup, collecting cardboard and tubing; preparation coverage. | 00:00:03.1 / 00:00:10.3 / 00:00:17.4 · [frames](clip-previews/R074.jpg) |
+| **R075** · [04-proto-motor/C1189.MP4](../big-raw-files/04-proto-motor/C1189.MP4) | 00:01:59.1 · 3840 × 2160 · 29.97 fps | Wide view holding long cardboard assembly and parts; preparation/explanation coverage. | 00:00:17.9 / 00:00:59.6 / 00:01:41.3 · [frames](clip-previews/R075.jpg) |
+| **R076** · [04-proto-motor/C1190.MP4](../big-raw-files/04-proto-motor/C1190.MP4) | 00:00:18.0 · 3840 × 2160 · 29.97 fps | Brief room/workbench movement while holding cardboard; low-priority setup coverage. | 00:00:02.7 / 00:00:09.0 / 00:00:15.3 · [frames](clip-previews/R076.jpg) |
+| **R077** · [04-proto-motor/C1191.MP4](../big-raw-files/04-proto-motor/C1191.MP4) | 00:00:52.6 · 3840 × 2160 · 29.97 fps | Standing gesturing and approaching camera; audio unreviewed. | 00:00:07.9 / 00:00:26.3 / 00:00:44.7 · [frames](clip-previews/R077.jpg) |
+| **R078** · [04-proto-motor/C1192.MP4](../big-raw-files/04-proto-motor/C1192.MP4) | 00:00:51.6 · 3840 × 2160 · 29.97 fps | Room setup with two people at workstations; behind-the-scenes coverage. | 00:00:07.7 / 00:00:25.8 / 00:00:43.8 · [frames](clip-previews/R078.jpg) |
+| **R079** · [04-proto-motor/C1193.MP4](../big-raw-files/04-proto-motor/C1193.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Wide view putting on belt assembly; short setup take. | 00:00:01.9 / 00:00:06.3 / 00:00:10.6 · [frames](clip-previews/R079.jpg) |
+| **R080** · [04-proto-motor/C1195.MP4](../big-raw-files/04-proto-motor/C1195.MP4) | 00:00:11.5 · 3840 × 2160 · 29.97 fps | Front/side view wearing electronics and spool on waist belt; candidate system reveal. | 00:00:01.7 / 00:00:05.8 / 00:00:09.8 · [frames](clip-previews/R080.jpg) |
+| **R081** · [04-proto-motor/C1196.MP4](../big-raw-files/04-proto-motor/C1196.MP4) | 00:00:13.0 · 3840 × 2160 · 29.97 fps | Back/side view of worn electronics, ending close to camera. | 00:00:02.0 / 00:00:06.5 / 00:00:11.1 · [frames](clip-previews/R081.jpg) |
+| **R082** · [04-proto-motor/C1197.MP4](../big-raw-files/04-proto-motor/C1197.MP4) | 00:00:28.5 · 3840 × 2160 · 29.97 fps | Wide front/back worn-device view and steps; candidate whole-system coverage. | 00:00:04.3 / 00:00:14.3 / 00:00:24.2 · [frames](clip-previews/R082.jpg) |
+| **R083** · [04-proto-motor/C1198.MP4](../big-raw-files/04-proto-motor/C1198.MP4) | 00:00:52.6 · 3840 × 2160 · 29.97 fps | Wide worn-device view with adjustments and steps; verify actual activation in playback. | 00:00:07.9 / 00:00:26.3 / 00:00:44.7 · [frames](clip-previews/R083.jpg) |
+| **R084** · [04-proto-motor/C1199.MP4](../big-raw-files/04-proto-motor/C1199.MP4) | 00:00:19.5 · 3840 × 2160 · 29.97 fps | Close waist electronics/spool view; strong component detail, end partly occluded. | 00:00:02.9 / 00:00:09.8 / 00:00:16.6 · [frames](clip-previews/R084.jpg) |
+| **R085** · [04-proto-motor/C1200.MP4](../big-raw-files/04-proto-motor/C1200.MP4) | 00:00:20.0 · 3840 × 2160 · 29.97 fps | Close-up of worn controller, wiring and white spool; strong electronics overview. | 00:00:03.0 / 00:00:10.0 / 00:00:17.0 · [frames](clip-previews/R085.jpg) |
+| **R086** · [04-proto-motor/C1201.MP4](../big-raw-files/04-proto-motor/C1201.MP4) | 00:00:08.5 · 3840 × 2160 · 29.97 fps | Top-down waist-mounted spool and electronics; handheld detail. | 00:00:01.3 / 00:00:04.3 / 00:00:07.2 · [frames](clip-previews/R086.jpg) |
+| **R087** · [04-proto-motor/C1202.MP4](../big-raw-files/04-proto-motor/C1202.MP4) | 00:00:06.5 · 3840 × 2160 · 29.97 fps | Top-down spool and electronics, alternate short take. | 00:00:01.0 / 00:00:03.3 / 00:00:05.5 · [frames](clip-previews/R087.jpg) |
+| **R088** · [04-proto-motor/C1203.MP4](../big-raw-files/04-proto-motor/C1203.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Tighter top-down white spool and mount; useful mechanism detail. | 00:00:01.9 / 00:00:06.3 / 00:00:10.6 · [frames](clip-previews/R088.jpg) |
+| **R089** · [04-proto-motor/DSC05159.JPG](../big-raw-files/04-proto-motor/DSC05159.JPG) | Image · 7008 × 4672 | Top-down worn motor/spool/electronics assembly. | Still visually reviewed |
+| **R090** · [04-proto-motor/DSC05160.JPG](../big-raw-files/04-proto-motor/DSC05160.JPG) | Image · 7008 × 4672 | Oblique worn electronics and spool view. | Still visually reviewed |
+| **R091** · [04-proto-motor/DSC05161.JPG](../big-raw-files/04-proto-motor/DSC05161.JPG) | Image · 7008 × 4672 | Front worn electronics board, wires and spool. | Still visually reviewed |
+| **R092** · [04-proto-motor/DSC05162.JPG](../big-raw-files/04-proto-motor/DSC05162.JPG) | Image · 7008 × 4672 | Side worn electronics board and spool. | Still visually reviewed |
+| **R093** · [04-proto-motor/DSC05163.JPG](../big-raw-files/04-proto-motor/DSC05163.JPG) | Image · 7008 × 4672 | Whole device flat lay: belt, thigh wrap, shoe, cable and electronics. | Still visually reviewed |
+| **R094** · [04-proto-motor/DSC05164.JPG](../big-raw-files/04-proto-motor/DSC05164.JPG) | Image · 7008 × 4672 | Electronics, battery/power box and sensor-equipped shoe flat lay. | Still visually reviewed |
 
 ## 05-proto
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R095 | [C1187.MP4](../big-raw-files/05-proto/C1187.MP4) | Video | 00:00:21 | 3840 × 2160 | 29.97 | 256.3 | R074 |
-| R096 | [C1189.MP4](../big-raw-files/05-proto/C1189.MP4) | Video | 00:01:59 | 3840 × 2160 | 29.97 | 896.3 | R075 |
-| R097 | [C1190.MP4](../big-raw-files/05-proto/C1190.MP4) | Video | 00:00:18 | 3840 × 2160 | 29.97 | 224.3 | R076 |
-| R098 | [C1191.MP4](../big-raw-files/05-proto/C1191.MP4) | Video | 00:00:53 | 3840 × 2160 | 29.97 | 448.3 | R077 |
-| R099 | [C1192.MP4](../big-raw-files/05-proto/C1192.MP4) | Video | 00:00:52 | 3840 × 2160 | 29.97 | 640.3 | R078 |
-| R100 | [C1193.MP4](../big-raw-files/05-proto/C1193.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 160.3 | R079 |
-| R101 | [C1195.MP4](../big-raw-files/05-proto/C1195.MP4) | Video | 00:00:12 | 3840 × 2160 | 29.97 | 128.3 | R080 |
-| R102 | [C1196.MP4](../big-raw-files/05-proto/C1196.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | R081 |
-| R103 | [C1197.MP4](../big-raw-files/05-proto/C1197.MP4) | Video | 00:00:29 | 3840 × 2160 | 29.97 | 256.3 | R082 |
-| R104 | [C1198.MP4](../big-raw-files/05-proto/C1198.MP4) | Video | 00:00:53 | 3840 × 2160 | 29.97 | 448.3 | R083 |
-| R105 | [C1199.MP4](../big-raw-files/05-proto/C1199.MP4) | Video | 00:00:20 | 3840 × 2160 | 29.97 | 192.3 | R084 |
-| R106 | [C1200.MP4](../big-raw-files/05-proto/C1200.MP4) | Video | 00:00:20 | 3840 × 2160 | 29.97 | 192.3 | R085 |
-| R107 | [C1201.MP4](../big-raw-files/05-proto/C1201.MP4) | Video | 00:00:09 | 3840 × 2160 | 29.97 | 128.3 | R086 |
-| R108 | [C1202.MP4](../big-raw-files/05-proto/C1202.MP4) | Video | 00:00:07 | 3840 × 2160 | 29.97 | 64.3 | R087 |
-| R109 | [C1203.MP4](../big-raw-files/05-proto/C1203.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | R088 |
-| R110 | [C1204.MP4](../big-raw-files/05-proto/C1204.MP4) | Video | 00:00:21 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R111 | [C1205.MP4](../big-raw-files/05-proto/C1205.MP4) | Video | 00:00:25 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R112 | [C1206.MP4](../big-raw-files/05-proto/C1206.MP4) | Video | 00:00:50 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R113 | [C1207.MP4](../big-raw-files/05-proto/C1207.MP4) | Video | 00:00:10 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R114 | [C1208.MP4](../big-raw-files/05-proto/C1208.MP4) | Video | 00:00:27 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R115 | [C1209.MP4](../big-raw-files/05-proto/C1209.MP4) | Video | 00:00:45 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R116 | [C1210.MP4](../big-raw-files/05-proto/C1210.MP4) | Video | 00:00:12 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R117 | [C1211.MP4](../big-raw-files/05-proto/C1211.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R118 | [C1212.MP4](../big-raw-files/05-proto/C1212.MP4) | Video | 00:00:41 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R119 | [DSC05159.JPG](../big-raw-files/05-proto/DSC05159.JPG) | Image | — | 7008 × 4672 | — | 9.1 | R089 |
-| R120 | [DSC05160.JPG](../big-raw-files/05-proto/DSC05160.JPG) | Image | — | 7008 × 4672 | — | 10.5 | R090 |
-| R121 | [DSC05161.JPG](../big-raw-files/05-proto/DSC05161.JPG) | Image | — | 7008 × 4672 | — | 9.5 | R091 |
-| R122 | [DSC05162.JPG](../big-raw-files/05-proto/DSC05162.JPG) | Image | — | 7008 × 4672 | — | 9.6 | R092 |
-| R123 | [DSC05163.JPG](../big-raw-files/05-proto/DSC05163.JPG) | Image | — | 7008 × 4672 | — | 12.0 | R093 |
-| R124 | [DSC05164.JPG](../big-raw-files/05-proto/DSC05164.JPG) | Image | — | 7008 × 4672 | — | 12.9 | R094 |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R095 | Exact copy of R074; refer to that review | — | — | — |
-| R096 | Exact copy of R075; refer to that review | — | — | — |
-| R097 | Exact copy of R076; refer to that review | — | — | — |
-| R098 | Exact copy of R077; refer to that review | — | — | — |
-| R099 | Exact copy of R078; refer to that review | — | — | — |
-| R100 | Exact copy of R079; refer to that review | — | — | — |
-| R101 | Exact copy of R080; refer to that review | — | — | — |
-| R102 | Exact copy of R081; refer to that review | — | — | — |
-| R103 | Exact copy of R082; refer to that review | — | — | — |
-| R104 | Exact copy of R083; refer to that review | — | — | — |
-| R105 | Exact copy of R084; refer to that review | — | — | — |
-| R106 | Exact copy of R085; refer to that review | — | — | — |
-| R107 | Exact copy of R086; refer to that review | — | — | — |
-| R108 | Exact copy of R087; refer to that review | — | — | — |
-| R109 | Exact copy of R088; refer to that review | — | — | — |
-| R110 | Not reviewed | — | — | — |
-| R111 | Not reviewed | — | — | — |
-| R112 | Not reviewed | — | — | — |
-| R113 | Not reviewed | — | — | — |
-| R114 | Not reviewed | — | — | — |
-| R115 | Not reviewed | — | — | — |
-| R116 | Not reviewed | — | — | — |
-| R117 | Not reviewed | — | — | — |
-| R118 | Not reviewed | — | — | — |
-| R119 | Exact copy of R089; refer to that review | — | — | — |
-| R120 | Exact copy of R090; refer to that review | — | — | — |
-| R121 | Exact copy of R091; refer to that review | — | — | — |
-| R122 | Exact copy of R092; refer to that review | — | — | — |
-| R123 | Exact copy of R093; refer to that review | — | — | — |
-| R124 | Exact copy of R094; refer to that review | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R095** · [05-proto/C1187.MP4](../big-raw-files/05-proto/C1187.MP4) | 00:00:20.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R074** (04-proto-motor/C1187.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R096** · [05-proto/C1189.MP4](../big-raw-files/05-proto/C1189.MP4) | 00:01:59.1 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R075** (04-proto-motor/C1189.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R097** · [05-proto/C1190.MP4](../big-raw-files/05-proto/C1190.MP4) | 00:00:18.0 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R076** (04-proto-motor/C1190.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R098** · [05-proto/C1191.MP4](../big-raw-files/05-proto/C1191.MP4) | 00:00:52.6 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R077** (04-proto-motor/C1191.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R099** · [05-proto/C1192.MP4](../big-raw-files/05-proto/C1192.MP4) | 00:00:51.6 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R078** (04-proto-motor/C1192.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R100** · [05-proto/C1193.MP4](../big-raw-files/05-proto/C1193.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R079** (04-proto-motor/C1193.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R101** · [05-proto/C1195.MP4](../big-raw-files/05-proto/C1195.MP4) | 00:00:11.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R080** (04-proto-motor/C1195.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R102** · [05-proto/C1196.MP4](../big-raw-files/05-proto/C1196.MP4) | 00:00:13.0 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R081** (04-proto-motor/C1196.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R103** · [05-proto/C1197.MP4](../big-raw-files/05-proto/C1197.MP4) | 00:00:28.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R082** (04-proto-motor/C1197.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R104** · [05-proto/C1198.MP4](../big-raw-files/05-proto/C1198.MP4) | 00:00:52.6 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R083** (04-proto-motor/C1198.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R105** · [05-proto/C1199.MP4](../big-raw-files/05-proto/C1199.MP4) | 00:00:19.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R084** (04-proto-motor/C1199.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R106** · [05-proto/C1200.MP4](../big-raw-files/05-proto/C1200.MP4) | 00:00:20.0 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R085** (04-proto-motor/C1200.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R107** · [05-proto/C1201.MP4](../big-raw-files/05-proto/C1201.MP4) | 00:00:08.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R086** (04-proto-motor/C1201.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R108** · [05-proto/C1202.MP4](../big-raw-files/05-proto/C1202.MP4) | 00:00:06.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R087** (04-proto-motor/C1202.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R109** · [05-proto/C1203.MP4](../big-raw-files/05-proto/C1203.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Exact duplicate of **R088** (04-proto-motor/C1203.MP4); same visual content. Keep one in edit. | SHA-256 match |
+| **R110** · [05-proto/C1204.MP4](../big-raw-files/05-proto/C1204.MP4) | 00:00:20.5 · 3840 × 2160 · 29.97 fps | Front/back/side worn-device view with orange marker at waist; system overview. | 00:00:03.1 / 00:00:10.3 / 00:00:17.4 · [frames](clip-previews/R110.jpg) |
+| **R111** · [05-proto/C1205.MP4](../big-raw-files/05-proto/C1205.MP4) | 00:00:25.0 · 3840 × 2160 · 29.97 fps | Wide worn-device view, adjusting leg then turning; alternate setup take. | 00:00:03.8 / 00:00:12.5 / 00:00:21.3 · [frames](clip-previews/R111.jpg) |
+| **R112** · [05-proto/C1206.MP4](../big-raw-files/05-proto/C1206.MP4) | 00:00:49.5 · 3840 × 2160 · 29.97 fps | Side/front device view and waist adjustment; verify activation in playback. | 00:00:07.4 / 00:00:24.8 / 00:00:42.1 · [frames](clip-previews/R112.jpg) |
+| **R113** · [05-proto/C1207.MP4](../big-raw-files/05-proto/C1207.MP4) | 00:00:10.0 · 3840 × 2160 · 29.97 fps | Brief back view, empty frame, then partial body; low-priority transition. | 00:00:01.5 / 00:00:05.0 / 00:00:08.5 · [frames](clip-previews/R113.jpg) |
+| **R114** · [05-proto/C1208.MP4](../big-raw-files/05-proto/C1208.MP4) | 00:00:27.0 · 3840 × 2160 · 29.97 fps | Back/side/front device views; candidate overview. | 00:00:04.1 / 00:00:13.5 / 00:00:23.0 · [frames](clip-previews/R114.jpg) |
+| **R115** · [05-proto/C1209.MP4](../big-raw-files/05-proto/C1209.MP4) | 00:00:45.0 · 3840 × 2160 · 29.97 fps | Wide front/side device view; alternate demonstration take. | 00:00:06.8 / 00:00:22.5 / 00:00:38.3 · [frames](clip-previews/R115.jpg) |
+| **R116** · [05-proto/C1210.MP4](../big-raw-files/05-proto/C1210.MP4) | 00:00:11.5 · 3840 × 2160 · 29.97 fps | Top-down motor and orange/green markers; marker positions differ across samples, verify motion in playback. | 00:00:01.7 / 00:00:05.8 / 00:00:09.8 · [frames](clip-previews/R116.jpg) |
+| **R117** · [05-proto/C1211.MP4](../big-raw-files/05-proto/C1211.MP4) | 00:00:13.0 · 3840 × 2160 · 29.97 fps | Close waist view then full body; candidate transition from part to whole. | 00:00:02.0 / 00:00:06.5 / 00:00:11.1 · [frames](clip-previews/R117.jpg) |
+| **R118** · [05-proto/C1212.MP4](../big-raw-files/05-proto/C1212.MP4) | 00:00:41.0 · 3840 × 2160 · 29.97 fps | Medium front/side lower-body view with worn electronics and shoe routing. | 00:00:06.2 / 00:00:20.5 / 00:00:34.9 · [frames](clip-previews/R118.jpg) |
+| **R119** · [05-proto/DSC05159.JPG](../big-raw-files/05-proto/DSC05159.JPG) | Image · 7008 × 4672 | Exact duplicate of **R089** (04-proto-motor/DSC05159.JPG); same visual content. Keep one in edit. | SHA-256 match |
+| **R120** · [05-proto/DSC05160.JPG](../big-raw-files/05-proto/DSC05160.JPG) | Image · 7008 × 4672 | Exact duplicate of **R090** (04-proto-motor/DSC05160.JPG); same visual content. Keep one in edit. | SHA-256 match |
+| **R121** · [05-proto/DSC05161.JPG](../big-raw-files/05-proto/DSC05161.JPG) | Image · 7008 × 4672 | Exact duplicate of **R091** (04-proto-motor/DSC05161.JPG); same visual content. Keep one in edit. | SHA-256 match |
+| **R122** · [05-proto/DSC05162.JPG](../big-raw-files/05-proto/DSC05162.JPG) | Image · 7008 × 4672 | Exact duplicate of **R092** (04-proto-motor/DSC05162.JPG); same visual content. Keep one in edit. | SHA-256 match |
+| **R123** · [05-proto/DSC05163.JPG](../big-raw-files/05-proto/DSC05163.JPG) | Image · 7008 × 4672 | Exact duplicate of **R093** (04-proto-motor/DSC05163.JPG); same visual content. Keep one in edit. | SHA-256 match |
+| **R124** · [05-proto/DSC05164.JPG](../big-raw-files/05-proto/DSC05164.JPG) | Image · 7008 × 4672 | Exact duplicate of **R094** (04-proto-motor/DSC05164.JPG); same visual content. Keep one in edit. | SHA-256 match |
 
 ## 06-proto
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R125 | [DSC05165.ARW](../big-raw-files/06-proto/DSC05165.ARW) | Camera RAW | — | — | — | 20.1 | — |
-| R126 | [DSC05165.JPG](../big-raw-files/06-proto/DSC05165.JPG) | Image | — | 7008 × 4672 | — | 10.7 | — |
-| R127 | [DSC05166.ARW](../big-raw-files/06-proto/DSC05166.ARW) | Camera RAW | — | — | — | 20.3 | — |
-| R128 | [DSC05166.JPG](../big-raw-files/06-proto/DSC05166.JPG) | Image | — | 7008 × 4672 | — | 10.9 | — |
-| R129 | [DSC05167.ARW](../big-raw-files/06-proto/DSC05167.ARW) | Camera RAW | — | — | — | 20.6 | — |
-| R130 | [DSC05167.JPG](../big-raw-files/06-proto/DSC05167.JPG) | Image | — | 7008 × 4672 | — | 11.9 | — |
-| R131 | [DSC05168.ARW](../big-raw-files/06-proto/DSC05168.ARW) | Camera RAW | — | — | — | 20.1 | — |
-| R132 | [DSC05168.JPG](../big-raw-files/06-proto/DSC05168.JPG) | Image | — | 7008 × 4672 | — | 11.7 | — |
-| R133 | [DSC05169.ARW](../big-raw-files/06-proto/DSC05169.ARW) | Camera RAW | — | — | — | 20.0 | — |
-| R134 | [DSC05169.JPG](../big-raw-files/06-proto/DSC05169.JPG) | Image | — | 7008 × 4672 | — | 11.0 | — |
-| R135 | [DSC05170.ARW](../big-raw-files/06-proto/DSC05170.ARW) | Camera RAW | — | — | — | 19.9 | — |
-| R136 | [DSC05170.JPG](../big-raw-files/06-proto/DSC05170.JPG) | Image | — | 7008 × 4672 | — | 9.5 | — |
-| R137 | [DSC05171.ARW](../big-raw-files/06-proto/DSC05171.ARW) | Camera RAW | — | — | — | 18.1 | — |
-| R138 | [DSC05171.JPG](../big-raw-files/06-proto/DSC05171.JPG) | Image | — | 7008 × 4672 | — | 7.4 | — |
-| R139 | [DSC05172.ARW](../big-raw-files/06-proto/DSC05172.ARW) | Camera RAW | — | — | — | 19.2 | — |
-| R140 | [DSC05172.JPG](../big-raw-files/06-proto/DSC05172.JPG) | Image | — | 7008 × 4672 | — | 9.1 | — |
-| R141 | [DSC05173.ARW](../big-raw-files/06-proto/DSC05173.ARW) | Camera RAW | — | — | — | 18.7 | — |
-| R142 | [DSC05173.JPG](../big-raw-files/06-proto/DSC05173.JPG) | Image | — | 7008 × 4672 | — | 9.1 | — |
-| R143 | [DSC05174.ARW](../big-raw-files/06-proto/DSC05174.ARW) | Camera RAW | — | — | — | 19.7 | — |
-| R144 | [DSC05174.JPG](../big-raw-files/06-proto/DSC05174.JPG) | Image | — | 7008 × 4672 | — | 8.8 | — |
-| R145 | [DSC05175.ARW](../big-raw-files/06-proto/DSC05175.ARW) | Camera RAW | — | — | — | 19.4 | — |
-| R146 | [DSC05175.JPG](../big-raw-files/06-proto/DSC05175.JPG) | Image | — | 7008 × 4672 | — | 8.7 | — |
-| R147 | [DSC05176.ARW](../big-raw-files/06-proto/DSC05176.ARW) | Camera RAW | — | — | — | 20.6 | — |
-| R148 | [DSC05176.JPG](../big-raw-files/06-proto/DSC05176.JPG) | Image | — | 7008 × 4672 | — | 11.0 | — |
-| R149 | [DSC05177.ARW](../big-raw-files/06-proto/DSC05177.ARW) | Camera RAW | — | — | — | 20.2 | — |
-| R150 | [DSC05177.JPG](../big-raw-files/06-proto/DSC05177.JPG) | Image | — | 7008 × 4672 | — | 9.6 | — |
-| R151 | [DSC05178.ARW](../big-raw-files/06-proto/DSC05178.ARW) | Camera RAW | — | — | — | 20.0 | — |
-| R152 | [DSC05178.JPG](../big-raw-files/06-proto/DSC05178.JPG) | Image | — | 7008 × 4672 | — | 9.6 | — |
-| R153 | [DSC05179.JPG](../big-raw-files/06-proto/DSC05179.JPG) | Image | — | 7008 × 4672 | — | 10.1 | — |
-| R154 | [C1213.MP4](../big-raw-files/06-proto/videos/C1213.MP4) | Video | 00:00:42 | 3840 × 2160 | 29.97 | 512.3 | — |
-| R155 | [C1214.MP4](../big-raw-files/06-proto/videos/C1214.MP4) | Video | 00:02:12 | 3840 × 2160 | 29.97 | 1024.3 | — |
-| R156 | [C1215.MP4](../big-raw-files/06-proto/videos/C1215.MP4) | Video | 00:00:41 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R157 | [C1216.MP4](../big-raw-files/06-proto/videos/C1216.MP4) | Video | 00:00:09 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R158 | [C1217.MP4](../big-raw-files/06-proto/videos/C1217.MP4) | Video | 00:00:07 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R159 | [C1218.MP4](../big-raw-files/06-proto/videos/C1218.MP4) | Video | 00:00:07 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R160 | [C1219.MP4](../big-raw-files/06-proto/videos/C1219.MP4) | Video | 00:00:15 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R161 | [C1220.MP4](../big-raw-files/06-proto/videos/C1220.MP4) | Video | 00:00:09 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R162 | [C1221.MP4](../big-raw-files/06-proto/videos/C1221.MP4) | Video | 00:00:28 | 3840 × 2160 | 29.97 | 256.3 | — |
-| R163 | [C1222.MP4](../big-raw-files/06-proto/videos/C1222.MP4) | Video | 00:00:50 | 3840 × 2160 | 29.97 | 384.3 | — |
-| R164 | [C1223.MP4](../big-raw-files/06-proto/videos/C1223.MP4) | Video | 00:00:35 | 3840 × 2160 | 29.97 | 320.3 | — |
-| R165 | [C1224.MP4](../big-raw-files/06-proto/videos/C1224.MP4) | Video | 00:00:19 | 3840 × 2160 | 29.97 | 192.3 | — |
-| R166 | [C1225.MP4](../big-raw-files/06-proto/videos/C1225.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R167 | [C1226.MP4](../big-raw-files/06-proto/videos/C1226.MP4) | Video | 00:00:04 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R168 | [C1227.MP4](../big-raw-files/06-proto/videos/C1227.MP4) | Video | 00:00:09 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R169 | [C1228.MP4](../big-raw-files/06-proto/videos/C1228.MP4) | Video | 00:00:05 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R170 | [C1229.MP4](../big-raw-files/06-proto/videos/C1229.MP4) | Video | 00:00:06 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R171 | [C1230.MP4](../big-raw-files/06-proto/videos/C1230.MP4) | Video | 00:00:08 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R172 | [C1231.MP4](../big-raw-files/06-proto/videos/C1231.MP4) | Video | 00:00:05 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R173 | [C1232.MP4](../big-raw-files/06-proto/videos/C1232.MP4) | Video | 00:00:10 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R174 | [C1233.MP4](../big-raw-files/06-proto/videos/C1233.MP4) | Video | 00:00:07 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R175 | [C1234.MP4](../big-raw-files/06-proto/videos/C1234.MP4) | Video | 00:00:06 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R176 | [C1235.MP4](../big-raw-files/06-proto/videos/C1235.MP4) | Video | 00:00:06 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R177 | [C1236.MP4](../big-raw-files/06-proto/videos/C1236.MP4) | Video | 00:00:07 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R178 | [C1237.MP4](../big-raw-files/06-proto/videos/C1237.MP4) | Video | 00:00:11 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R179 | [C1238.MP4](../big-raw-files/06-proto/videos/C1238.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R180 | [C1239.MP4](../big-raw-files/06-proto/videos/C1239.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R125 | Not reviewed | — | — | — |
-| R126 | Not reviewed | — | — | — |
-| R127 | Not reviewed | — | — | — |
-| R128 | Not reviewed | — | — | — |
-| R129 | Not reviewed | — | — | — |
-| R130 | Not reviewed | — | — | — |
-| R131 | Not reviewed | — | — | — |
-| R132 | Not reviewed | — | — | — |
-| R133 | Not reviewed | — | — | — |
-| R134 | Not reviewed | — | — | — |
-| R135 | Not reviewed | — | — | — |
-| R136 | Not reviewed | — | — | — |
-| R137 | Not reviewed | — | — | — |
-| R138 | Not reviewed | — | — | — |
-| R139 | Not reviewed | — | — | — |
-| R140 | Not reviewed | — | — | — |
-| R141 | Not reviewed | — | — | — |
-| R142 | Not reviewed | — | — | — |
-| R143 | Not reviewed | — | — | — |
-| R144 | Not reviewed | — | — | — |
-| R145 | Not reviewed | — | — | — |
-| R146 | Not reviewed | — | — | — |
-| R147 | Not reviewed | — | — | — |
-| R148 | Not reviewed | — | — | — |
-| R149 | Not reviewed | — | — | — |
-| R150 | Not reviewed | — | — | — |
-| R151 | Not reviewed | — | — | — |
-| R152 | Not reviewed | — | — | — |
-| R153 | Not reviewed | — | — | — |
-| R154 | Not reviewed | — | — | — |
-| R155 | Not reviewed | — | — | — |
-| R156 | Not reviewed | — | — | — |
-| R157 | Not reviewed | — | — | — |
-| R158 | Not reviewed | — | — | — |
-| R159 | Not reviewed | — | — | — |
-| R160 | Not reviewed | — | — | — |
-| R161 | Not reviewed | — | — | — |
-| R162 | Not reviewed | — | — | — |
-| R163 | Not reviewed | — | — | — |
-| R164 | Not reviewed | — | — | — |
-| R165 | Not reviewed | — | — | — |
-| R166 | Not reviewed | — | — | — |
-| R167 | Not reviewed | — | — | — |
-| R168 | Not reviewed | — | — | — |
-| R169 | Not reviewed | — | — | — |
-| R170 | Not reviewed | — | — | — |
-| R171 | Not reviewed | — | — | — |
-| R172 | Not reviewed | — | — | — |
-| R173 | Not reviewed | — | — | — |
-| R174 | Not reviewed | — | — | — |
-| R175 | Not reviewed | — | — | — |
-| R176 | Not reviewed | — | — | — |
-| R177 | Not reviewed | — | — | — |
-| R178 | Not reviewed | — | — | — |
-| R179 | Not reviewed | — | — | — |
-| R180 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R125** · [06-proto/DSC05165.ARW](../big-raw-files/06-proto/DSC05165.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R126 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R126** · [06-proto/DSC05165.JPG](../big-raw-files/06-proto/DSC05165.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R127** · [06-proto/DSC05166.ARW](../big-raw-files/06-proto/DSC05166.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R128 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R128** · [06-proto/DSC05166.JPG](../big-raw-files/06-proto/DSC05166.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R129** · [06-proto/DSC05167.ARW](../big-raw-files/06-proto/DSC05167.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R130 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R130** · [06-proto/DSC05167.JPG](../big-raw-files/06-proto/DSC05167.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R131** · [06-proto/DSC05168.ARW](../big-raw-files/06-proto/DSC05168.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R132 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R132** · [06-proto/DSC05168.JPG](../big-raw-files/06-proto/DSC05168.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R133** · [06-proto/DSC05169.ARW](../big-raw-files/06-proto/DSC05169.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R134 reviewed: Belt and thigh wrap laid out with cable between them. RAW rendering/color not verified. | JPEG companion only |
+| **R134** · [06-proto/DSC05169.JPG](../big-raw-files/06-proto/DSC05169.JPG) | Image · 7008 × 4672 | Belt and thigh wrap laid out with cable between them. | Still visually reviewed |
+| **R135** · [06-proto/DSC05170.ARW](../big-raw-files/06-proto/DSC05170.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R136 reviewed: Colored line/housing markers below thigh guide; troubleshooting detail. RAW rendering/color not verified. | JPEG companion only |
+| **R136** · [06-proto/DSC05170.JPG](../big-raw-files/06-proto/DSC05170.JPG) | Image · 7008 × 4672 | Colored line/housing markers below thigh guide; troubleshooting detail. | Still visually reviewed |
+| **R137** · [06-proto/DSC05171.ARW](../big-raw-files/06-proto/DSC05171.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R138 reviewed: White spool with orange marker on servo; tight component view. RAW rendering/color not verified. | JPEG companion only |
+| **R138** · [06-proto/DSC05171.JPG](../big-raw-files/06-proto/DSC05171.JPG) | Image · 7008 × 4672 | White spool with orange marker on servo; tight component view. | Still visually reviewed |
+| **R139** · [06-proto/DSC05172.ARW](../big-raw-files/06-proto/DSC05172.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R140 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R140** · [06-proto/DSC05172.JPG](../big-raw-files/06-proto/DSC05172.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R141** · [06-proto/DSC05173.ARW](../big-raw-files/06-proto/DSC05173.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R142 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R142** · [06-proto/DSC05173.JPG](../big-raw-files/06-proto/DSC05173.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R143** · [06-proto/DSC05174.ARW](../big-raw-files/06-proto/DSC05174.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R144 reviewed: Shoe sole with wired sensors attached. RAW rendering/color not verified. | JPEG companion only |
+| **R144** · [06-proto/DSC05174.JPG](../big-raw-files/06-proto/DSC05174.JPG) | Image · 7008 × 4672 | Shoe sole with wired sensors attached. | Still visually reviewed |
+| **R145** · [06-proto/DSC05175.ARW](../big-raw-files/06-proto/DSC05175.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R146 reviewed: White spool, servo and mount on cardboard belt. RAW rendering/color not verified. | JPEG companion only |
+| **R146** · [06-proto/DSC05175.JPG](../big-raw-files/06-proto/DSC05175.JPG) | Image · 7008 × 4672 | White spool, servo and mount on cardboard belt. | Still visually reviewed |
+| **R147** · [06-proto/DSC05176.ARW](../big-raw-files/06-proto/DSC05176.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R148 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R148** · [06-proto/DSC05176.JPG](../big-raw-files/06-proto/DSC05176.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R149** · [06-proto/DSC05177.ARW](../big-raw-files/06-proto/DSC05177.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R150 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R150** · [06-proto/DSC05177.JPG](../big-raw-files/06-proto/DSC05177.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R151** · [06-proto/DSC05178.ARW](../big-raw-files/06-proto/DSC05178.ARW) | Camera RAW · Dimensions unavailable | Camera RAW; not decoded. Same-basename JPEG R152 reviewed: Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. RAW rendering/color not verified. | JPEG companion only |
+| **R152** · [06-proto/DSC05178.JPG](../big-raw-files/06-proto/DSC05178.JPG) | Image · 7008 × 4672 | Device flat lay showing belt, thigh wrap, shoe connection and electronics; useful system diagram background. | Still visually reviewed |
+| **R153** · [06-proto/DSC05179.JPG](../big-raw-files/06-proto/DSC05179.JPG) | Image · 7008 × 4672 | Breadboard/resistor/jumper wiring close-up. | Still visually reviewed |
+| **R154** · [06-proto/videos/C1213.MP4](../big-raw-files/06-proto/videos/C1213.MP4) | 00:00:41.5 · 3840 × 2160 · 29.97 fps | Phone held while wearing device, then back belt adjustment; setup coverage. | 00:00:06.2 / 00:00:20.8 / 00:00:35.3 · [frames](clip-previews/R154.jpg) |
+| **R155** · [06-proto/videos/C1214.MP4](../big-raw-files/06-proto/videos/C1214.MP4) | 00:02:12.1 · 3840 × 2160 · 29.97 fps | Long front/side standing device demonstration; candidate full-system test, verify continuous action. | 00:00:19.8 / 00:01:06.1 / 00:01:52.3 · [frames](clip-previews/R155.jpg) |
+| **R156** · [06-proto/videos/C1215.MP4](../big-raw-files/06-proto/videos/C1215.MP4) | 00:00:40.5 · 3840 × 2160 · 29.97 fps | Standing setup, hair adjustment then front device view; favor later coverage. | 00:00:06.1 / 00:00:20.3 / 00:00:34.5 · [frames](clip-previews/R156.jpg) |
+| **R157** · [06-proto/videos/C1216.MP4](../big-raw-files/06-proto/videos/C1216.MP4) | 00:00:08.5 · 3840 × 2160 · 29.97 fps | Top-down white spool with orange marker; clear motor detail. | 00:00:01.3 / 00:00:04.3 / 00:00:07.2 · [frames](clip-previews/R157.jpg) |
+| **R158** · [06-proto/videos/C1217.MP4](../big-raw-files/06-proto/videos/C1217.MP4) | 00:00:07.0 · 3840 × 2160 · 29.97 fps | Top-down motor and shoe with leg extended; candidate mechanism-to-shoe relationship. | 00:00:01.1 / 00:00:03.5 / 00:00:06.0 · [frames](clip-previews/R158.jpg) |
+| **R159** · [06-proto/videos/C1218.MP4](../big-raw-files/06-proto/videos/C1218.MP4) | 00:00:07.0 · 3840 × 2160 · 29.97 fps | Alternate top-down motor and shoe view; short detail take. | 00:00:01.1 / 00:00:03.5 / 00:00:06.0 · [frames](clip-previews/R159.jpg) |
+| **R160** · [06-proto/videos/C1219.MP4](../big-raw-files/06-proto/videos/C1219.MP4) | 00:00:14.5 · 3840 × 2160 · 29.97 fps | Top-down spool with changing marker orientation; candidate motor-motion detail, confirm in playback. | 00:00:02.2 / 00:00:07.3 / 00:00:12.3 · [frames](clip-previews/R160.jpg) |
+| **R161** · [06-proto/videos/C1220.MP4](../big-raw-files/06-proto/videos/C1220.MP4) | 00:00:08.5 · 3840 × 2160 · 29.97 fps | Close-up colored markers on line/housing below thigh guide; strong troubleshooting detail. | 00:00:01.3 / 00:00:04.3 / 00:00:07.2 · [frames](clip-previews/R161.jpg) |
+| **R162** · [06-proto/videos/C1221.MP4](../big-raw-files/06-proto/videos/C1221.MP4) | 00:00:27.5 · 3840 × 2160 · 29.97 fps | Very close body/electronics framing; most samples occluded, low priority. | 00:00:04.1 / 00:00:13.8 / 00:00:23.4 · [frames](clip-previews/R162.jpg) |
+| **R163** · [06-proto/videos/C1222.MP4](../big-raw-files/06-proto/videos/C1222.MP4) | 00:00:50.0 · 3840 × 2160 · 29.97 fps | Front waist-mounted spool and orange marker; clear mount detail. | 00:00:07.5 / 00:00:25.0 / 00:00:42.5 · [frames](clip-previews/R163.jpg) |
+| **R164** · [06-proto/videos/C1223.MP4](../big-raw-files/06-proto/videos/C1223.MP4) | 00:00:34.5 · 3840 × 2160 · 29.97 fps | Wide front/side view of full worn assembly; candidate opening/ending overview. | 00:00:05.2 / 00:00:17.3 / 00:00:29.4 · [frames](clip-previews/R164.jpg) |
+| **R165** · [06-proto/videos/C1224.MP4](../big-raw-files/06-proto/videos/C1224.MP4) | 00:00:19.0 · 3840 × 2160 · 29.97 fps | Medium front/side electronics and spool view; system detail. | 00:00:02.9 / 00:00:09.5 / 00:00:16.2 · [frames](clip-previews/R165.jpg) |
+| **R166** · [06-proto/videos/C1225.MP4](../big-raw-files/06-proto/videos/C1225.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Close-up shoelace clasp and attached cord; strong shoe-connection detail. | 00:00:01.9 / 00:00:06.3 / 00:00:10.6 · [frames](clip-previews/R166.jpg) |
+| **R167** · [06-proto/videos/C1226.MP4](../big-raw-files/06-proto/videos/C1226.MP4) | 00:00:04.0 · 3840 × 2160 · 29.97 fps | Short desk shot with notebook, tape and tools; build B-roll. | 00:00:00.6 / 00:00:02.0 / 00:00:03.4 · [frames](clip-previews/R167.jpg) |
+| **R168** · [06-proto/videos/C1227.MP4](../big-raw-files/06-proto/videos/C1227.MP4) | 00:00:08.5 · 3840 × 2160 · 29.97 fps | Tight white spool/orange marker/servo view; strong mechanism insert. | 00:00:01.3 / 00:00:04.3 / 00:00:07.2 · [frames](clip-previews/R168.jpg) |
+| **R169** · [06-proto/videos/C1228.MP4](../big-raw-files/06-proto/videos/C1228.MP4) | 00:00:05.0 · 3840 × 2160 · 29.97 fps | Close-up breadboard and jumper wires; electronics insert. | 00:00:00.8 / 00:00:02.5 / 00:00:04.3 · [frames](clip-previews/R169.jpg) |
+| **R170** · [06-proto/videos/C1229.MP4](../big-raw-files/06-proto/videos/C1229.MP4) | 00:00:05.5 · 3840 × 2160 · 29.97 fps | Desk/tools/monitor overview; workshop B-roll. | 00:00:00.8 / 00:00:02.8 / 00:00:04.7 · [frames](clip-previews/R170.jpg) |
+| **R171** · [06-proto/videos/C1230.MP4](../big-raw-files/06-proto/videos/C1230.MP4) | 00:00:08.0 · 3840 × 2160 · 29.97 fps | Alternate desk/tools/monitor view; workshop B-roll. | 00:00:01.2 / 00:00:04.0 / 00:00:06.8 · [frames](clip-previews/R171.jpg) |
+| **R172** · [06-proto/videos/C1231.MP4](../big-raw-files/06-proto/videos/C1231.MP4) | 00:00:04.5 · 3840 × 2160 · 29.97 fps | Keyboard, loose wires and monitor; coding/workbench context. | 00:00:00.7 / 00:00:02.3 / 00:00:03.8 · [frames](clip-previews/R172.jpg) |
+| **R173** · [06-proto/videos/C1232.MP4](../big-raw-files/06-proto/videos/C1232.MP4) | 00:00:10.0 · 3840 × 2160 · 29.97 fps | Notebook, tape and pen close-up; design-process B-roll. | 00:00:01.5 / 00:00:05.0 / 00:00:08.5 · [frames](clip-previews/R173.jpg) |
+| **R174** · [06-proto/videos/C1233.MP4](../big-raw-files/06-proto/videos/C1233.MP4) | 00:00:06.5 · 3840 × 2160 · 29.97 fps | Breadboard/resistor/jumper close-up; circuit detail. | 00:00:01.0 / 00:00:03.3 / 00:00:05.5 · [frames](clip-previews/R174.jpg) |
+| **R175** · [06-proto/videos/C1234.MP4](../big-raw-files/06-proto/videos/C1234.MP4) | 00:00:05.5 · 3840 × 2160 · 29.97 fps | Controller board with lit LEDs and USB cable; controller insert. | 00:00:00.8 / 00:00:02.8 / 00:00:04.7 · [frames](clip-previews/R175.jpg) |
+| **R176** · [06-proto/videos/C1235.MP4](../big-raw-files/06-proto/videos/C1235.MP4) | 00:00:05.5 · 3840 × 2160 · 29.97 fps | Alternate controller/USB close-up; controller insert. | 00:00:00.8 / 00:00:02.8 / 00:00:04.7 · [frames](clip-previews/R176.jpg) |
+| **R177** · [06-proto/videos/C1236.MP4](../big-raw-files/06-proto/videos/C1236.MP4) | 00:00:07.0 · 3840 × 2160 · 29.97 fps | Shoe underside with taped sensors and wires; sensor placement detail. | 00:00:01.1 / 00:00:03.5 / 00:00:06.0 · [frames](clip-previews/R177.jpg) |
+| **R178** · [06-proto/videos/C1237.MP4](../big-raw-files/06-proto/videos/C1237.MP4) | 00:00:11.0 · 3840 × 2160 · 29.97 fps | Full shoe sole with wired sensors; strong sensor overview. | 00:00:01.7 / 00:00:05.5 / 00:00:09.4 · [frames](clip-previews/R178.jpg) |
+| **R179** · [06-proto/videos/C1238.MP4](../big-raw-files/06-proto/videos/C1238.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Breadboard, controller and batteries beside shoe; system layout. | 00:00:01.9 / 00:00:06.3 / 00:00:10.6 · [frames](clip-previews/R179.jpg) |
+| **R180** · [06-proto/videos/C1239.MP4](../big-raw-files/06-proto/videos/C1239.MP4) | 00:00:13.0 · 3840 × 2160 · 29.97 fps | Closer breadboard and battery holder view; power/wiring detail. | 00:00:02.0 / 00:00:06.5 / 00:00:11.1 · [frames](clip-previews/R180.jpg) |
 
 ## electronics
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R181 | [2026-08-12-physical-fsr-circuit.jpg](../big-raw-files/electronics/2026-08-12-physical-fsr-circuit.jpg) | Image | — | 4096 × 3072 | — | 2.2 | — |
-| R182 | [2026-08-12-tinkercad-fsr-circuit.png](../big-raw-files/electronics/2026-08-12-tinkercad-fsr-circuit.png) | Image | — | 1686 × 1014 | — | 0.2 | — |
-| R183 | [2026-08-13-battery-motor-wiring-plan.png](../big-raw-files/electronics/2026-08-13-battery-motor-wiring-plan.png) | Image | — | 797 × 399 | — | 0.1 | — |
-| R184 | [2026-08-13-two-fsr-physical-circuit.jpg](../big-raw-files/electronics/2026-08-13-two-fsr-physical-circuit.jpg) | Image | — | 4096 × 3072 | — | 1.7 | — |
-| R185 | [2026-08-13-two-fsr-test-setup.jpg](../big-raw-files/electronics/2026-08-13-two-fsr-test-setup.jpg) | Image | — | 3072 × 4096 | — | 1.6 | — |
-| R186 | [2026-08-13-two-fsr-tinkercad.png](../big-raw-files/electronics/2026-08-13-two-fsr-tinkercad.png) | Image | — | 759 × 385 | — | 0.0 | — |
-| R187 | [2026-08-15-hc05-physical-test.jpg](../big-raw-files/electronics/2026-08-15-hc05-physical-test.jpg) | Image | — | 4096 × 3072 | — | 2.4 | — |
-| R188 | [2026-08-15-hc05-wiring-diagram.png](../big-raw-files/electronics/2026-08-15-hc05-wiring-diagram.png) | Image | — | 3000 × 1708 | — | 0.3 | — |
-| R189 | [2026-08-20-servo-fsr-circuit.jpg](../big-raw-files/electronics/2026-08-20-servo-fsr-circuit.jpg) | Image | — | 4096 × 3072 | — | 2.1 | — |
-| R190 | [2026-08-20-servo-test-workspace.jpg](../big-raw-files/electronics/2026-08-20-servo-test-workspace.jpg) | Image | — | 4096 × 3072 | — | 1.9 | — |
-| R191 | [Copy of multi-fsr-testing.png](../big-raw-files/electronics/Copy%20of%20multi-fsr-testing.png) | Image | — | 1804 × 993 | — | 0.2 | — |
-| R192 | [fsr-testing.png](../big-raw-files/electronics/fsr-testing.png) | Image | — | 1284 × 890 | — | 0.1 | — |
-| R193 | [Screenshot 2026-08-16 200911.png](../big-raw-files/electronics/Screenshot%202026-08-16%20200911.png) | Image | — | 1084 × 1219 | — | 0.1 | — |
-| R194 | [Screenshot 2026-08-19 233304.png](../big-raw-files/electronics/Screenshot%202026-08-19%20233304.png) | Image | — | 1039 × 602 | — | 0.1 | — |
-| R195 | [Screenshot 2026-08-19 235343.png](../big-raw-files/electronics/Screenshot%202026-08-19%20235343.png) | Image | — | 493 × 360 | — | 0.0 | — |
-| R196 | [Wiring-FSR-To-Arduino.png](../big-raw-files/electronics/Wiring-FSR-To-Arduino.png) | Image | — | 566 × 377 | — | 0.0 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R181 | Not reviewed | — | — | — |
-| R182 | Not reviewed | — | — | — |
-| R183 | Not reviewed | — | — | — |
-| R184 | Not reviewed | — | — | — |
-| R185 | Not reviewed | — | — | — |
-| R186 | Not reviewed | — | — | — |
-| R187 | Not reviewed | — | — | — |
-| R188 | Not reviewed | — | — | — |
-| R189 | Not reviewed | — | — | — |
-| R190 | Not reviewed | — | — | — |
-| R191 | Not reviewed | — | — | — |
-| R192 | Not reviewed | — | — | — |
-| R193 | Not reviewed | — | — | — |
-| R194 | Not reviewed | — | — | — |
-| R195 | Not reviewed | — | — | — |
-| R196 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R181** · [electronics/2026-08-12-physical-fsr-circuit.jpg](../big-raw-files/electronics/2026-08-12-physical-fsr-circuit.jpg) | Image · 4096 × 3072 | Physical controller/breadboard sensor circuit on desk. | Still visually reviewed |
+| **R182** · [electronics/2026-08-12-tinkercad-fsr-circuit.png](../big-raw-files/electronics/2026-08-12-tinkercad-fsr-circuit.png) | Image · 1686 × 1014 | Tinkercad single-sensor circuit and code screenshot. | Still visually reviewed |
+| **R183** · [electronics/2026-08-13-battery-motor-wiring-plan.png](../big-raw-files/electronics/2026-08-13-battery-motor-wiring-plan.png) | Image · 797 × 399 | Two-sensor controller and motor/power wiring diagram. | Still visually reviewed |
+| **R184** · [electronics/2026-08-13-two-fsr-physical-circuit.jpg](../big-raw-files/electronics/2026-08-13-two-fsr-physical-circuit.jpg) | Image · 4096 × 3072 | Physical controller and two-sensor wiring on desk. | Still visually reviewed |
+| **R185** · [electronics/2026-08-13-two-fsr-test-setup.jpg](../big-raw-files/electronics/2026-08-13-two-fsr-test-setup.jpg) | Image · 3072 × 4096 | Physical circuit beneath monitor showing simulation/code. | Still visually reviewed |
+| **R186** · [electronics/2026-08-13-two-fsr-tinkercad.png](../big-raw-files/electronics/2026-08-13-two-fsr-tinkercad.png) | Image · 759 × 385 | Two-sensor controller/breadboard diagram. | Still visually reviewed |
+| **R187** · [electronics/2026-08-15-hc05-physical-test.jpg](../big-raw-files/electronics/2026-08-15-hc05-physical-test.jpg) | Image · 4096 × 3072 | Physical wireless-module test setup and power box; identity follows filename. | Still visually reviewed |
+| **R188** · [electronics/2026-08-15-hc05-wiring-diagram.png](../big-raw-files/electronics/2026-08-15-hc05-wiring-diagram.png) | Image · 3000 × 1708 | HC-05/controller wiring diagram; diagram image, not verified as-built wiring. | Still visually reviewed |
+| **R189** · [electronics/2026-08-20-servo-fsr-circuit.jpg](../big-raw-files/electronics/2026-08-20-servo-fsr-circuit.jpg) | Image · 4096 × 3072 | Servo/sensor circuit at desk with colored spool assembly. | Still visually reviewed |
+| **R190** · [electronics/2026-08-20-servo-test-workspace.jpg](../big-raw-files/electronics/2026-08-20-servo-test-workspace.jpg) | Image · 4096 × 3072 | Wide servo-test workspace and monitor. | Still visually reviewed |
+| **R191** · [electronics/Copy of multi-fsr-testing.png](../big-raw-files/electronics/Copy%20of%20multi-fsr-testing.png) | Image · 1804 × 993 | Two-sensor controller circuit diagram, alternate image. | Still visually reviewed |
+| **R192** · [electronics/fsr-testing.png](../big-raw-files/electronics/fsr-testing.png) | Image · 1284 × 890 | Single-sensor controller circuit diagram. | Still visually reviewed |
+| **R193** · [electronics/Screenshot 2026-08-16 200911.png](../big-raw-files/electronics/Screenshot%202026-08-16%20200911.png) | Image · 1084 × 1219 | Code-editor/chat screenshot; source-size reading needed for code details. | Still visually reviewed |
+| **R194** · [electronics/Screenshot 2026-08-19 233304.png](../big-raw-files/electronics/Screenshot%202026-08-19%20233304.png) | Image · 1039 × 602 | Two-sensor motor/power circuit diagram. | Still visually reviewed |
+| **R195** · [electronics/Screenshot 2026-08-19 235343.png](../big-raw-files/electronics/Screenshot%202026-08-19%20235343.png) | Image · 493 × 360 | Serial Monitor screenshot with FSR1, FSR2 and Servo values; illustrative output, not a validated measurement summary. | Still visually reviewed |
+| **R196** · [electronics/Wiring-FSR-To-Arduino.png](../big-raw-files/electronics/Wiring-FSR-To-Arduino.png) | Image · 566 × 377 | Branded Last Minute Engineers FSR wiring graphic; external-source image, check reuse rights before publishing. | Still visually reviewed |
 
 ## fsr-first-test
 
-| ID | File | Type | Duration | Dimensions | FPS | MiB | Duplicate of |
-|---|---|---|---|---|---:|---:|---|
-| R197 | [C1145.MP4](../big-raw-files/fsr-first-test/C1145.MP4) | Video | 00:01:37 | 3840 × 2160 | 29.97 | 1152.3 | — |
-| R198 | [C1146.MP4](../big-raw-files/fsr-first-test/C1146.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R199 | [C1148.MP4](../big-raw-files/fsr-first-test/C1148.MP4) | Video | 00:01:24 | 3840 × 2160 | 29.97 | 1024.3 | — |
-| R200 | [C1149.MP4](../big-raw-files/fsr-first-test/C1149.MP4) | Video | 00:00:10 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R201 | [C1150.MP4](../big-raw-files/fsr-first-test/C1150.MP4) | Video | 00:00:13 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R202 | [C1151.MP4](../big-raw-files/fsr-first-test/C1151.MP4) | Video | 00:00:11 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R203 | [C1152.MP4](../big-raw-files/fsr-first-test/C1152.MP4) | Video | 00:00:15 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R204 | [C1153.MP4](../big-raw-files/fsr-first-test/C1153.MP4) | Video | 00:00:05 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R205 | [C1154.MP4](../big-raw-files/fsr-first-test/C1154.MP4) | Video | 00:02:22 | 3840 × 2160 | 29.97 | 1088.3 | — |
-| R206 | [C1155.MP4](../big-raw-files/fsr-first-test/C1155.MP4) | Video | 00:00:08 | 3840 × 2160 | 29.97 | 64.3 | — |
-| R207 | [C1156.MP4](../big-raw-files/fsr-first-test/C1156.MP4) | Video | 00:00:12 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R208 | [C1158.MP4](../big-raw-files/fsr-first-test/C1158.MP4) | Video | 00:00:14 | 3840 × 2160 | 29.97 | 128.3 | — |
-| R209 | [C1159.MP4](../big-raw-files/fsr-first-test/C1159.MP4) | Video | 00:01:15 | 3840 × 2160 | 29.97 | 896.3 | — |
-| R210 | [C1160.MP4](../big-raw-files/fsr-first-test/C1160.MP4) | Video | 00:03:41 | 3840 × 2160 | 29.97 | 1664.3 | — |
-| R211 | [DSC04152.JPG](../big-raw-files/fsr-first-test/DSC04152.JPG) | Image | — | 7008 × 4672 | — | 11.3 | — |
-| R212 | [DSC04153.JPG](../big-raw-files/fsr-first-test/DSC04153.JPG) | Image | — | 7008 × 4672 | — | 6.1 | — |
-| R213 | [DSC04180.JPG](../big-raw-files/fsr-first-test/DSC04180.JPG) | Image | — | 7008 × 4672 | — | 6.5 | — |
-| R214 | [DSC04181.JPG](../big-raw-files/fsr-first-test/DSC04181.JPG) | Image | — | 7008 × 4672 | — | 6.6 | — |
-| R215 | [DSC04182.JPG](../big-raw-files/fsr-first-test/DSC04182.JPG) | Image | — | 7008 × 4672 | — | 6.6 | — |
-| R216 | [DSC04183.JPG](../big-raw-files/fsr-first-test/DSC04183.JPG) | Image | — | 7008 × 4672 | — | 6.4 | — |
-| R217 | [DSC04184.JPG](../big-raw-files/fsr-first-test/DSC04184.JPG) | Image | — | 7008 × 4672 | — | 7.2 | — |
-| R218 | [DSC04185.JPG](../big-raw-files/fsr-first-test/DSC04185.JPG) | Image | — | 7008 × 4672 | — | 7.7 | — |
-| R219 | [DSC04186.JPG](../big-raw-files/fsr-first-test/DSC04186.JPG) | Image | — | 4672 × 7008 | — | 7.8 | — |
-| R220 | [DSC04187.JPG](../big-raw-files/fsr-first-test/DSC04187.JPG) | Image | — | 7008 × 4672 | — | 7.0 | — |
-| R221 | [DSC04188.JPG](../big-raw-files/fsr-first-test/DSC04188.JPG) | Image | — | 7008 × 4672 | — | 6.2 | — |
-| R222 | [Recording 2026-08-14 170258.mp4](../big-raw-files/fsr-first-test/Recording%202026-08-14%20170258.mp4) | Video | 00:02:05 | 3440 × 1440 | 30.0 | 34.4 | — |
-| R223 | [Recording 2026-08-17 152303.mp4](../big-raw-files/fsr-first-test/Recording%202026-08-17%20152303.mp4) | Video | 00:03:26 | 3440 × 1392 | 30.0 | 62.2 | — |
-
-### Editorial Review
-
-| ID | What happens / actual prototype | Select in → out | Audio / image quality | Story beat / editing notes |
-|---|---|---|---|---|
-| R197 | Not reviewed | — | — | — |
-| R198 | Not reviewed | — | — | — |
-| R199 | Not reviewed | — | — | — |
-| R200 | Not reviewed | — | — | — |
-| R201 | Not reviewed | — | — | — |
-| R202 | Not reviewed | — | — | — |
-| R203 | Not reviewed | — | — | — |
-| R204 | Not reviewed | — | — | — |
-| R205 | Not reviewed | — | — | — |
-| R206 | Not reviewed | — | — | — |
-| R207 | Not reviewed | — | — | — |
-| R208 | Not reviewed | — | — | — |
-| R209 | Not reviewed | — | — | — |
-| R210 | Not reviewed | — | — | — |
-| R211 | Not reviewed | — | — | — |
-| R212 | Not reviewed | — | — | — |
-| R213 | Not reviewed | — | — | — |
-| R214 | Not reviewed | — | — | — |
-| R215 | Not reviewed | — | — | — |
-| R216 | Not reviewed | — | — | — |
-| R217 | Not reviewed | — | — | — |
-| R218 | Not reviewed | — | — | — |
-| R219 | Not reviewed | — | — | — |
-| R220 | Not reviewed | — | — | — |
-| R221 | Not reviewed | — | — | — |
-| R222 | Not reviewed | — | — | — |
-| R223 | Not reviewed | — | — | — |
+| ID / source | Duration / format | Visual description and editing use | Sample times / review |
+|---|---|---|---|
+| **R197** · [fsr-first-test/C1145.MP4](../big-raw-files/fsr-first-test/C1145.MP4) | 00:01:36.6 · 3840 × 2160 · 29.97 fps | Hands assembling sensor wiring and breadboard at desk; build sequence. | 00:00:14.5 / 00:00:48.3 / 00:01:22.1 · [frames](clip-previews/R197.jpg) |
+| **R198** · [fsr-first-test/C1146.MP4](../big-raw-files/fsr-first-test/C1146.MP4) | 00:00:13.0 · 3840 × 2160 · 29.97 fps | Person handling a camera at desk; behind-the-scenes cutaway, audio unreviewed. | 00:00:02.0 / 00:00:06.5 / 00:00:11.1 · [frames](clip-previews/R198.jpg) |
+| **R199** · [fsr-first-test/C1148.MP4](../big-raw-files/fsr-first-test/C1148.MP4) | 00:01:24.1 · 3840 × 2160 · 29.97 fps | Hands soldering wires at worktable; useful fabrication sequence. | 00:00:12.6 / 00:00:42.0 / 00:01:11.5 · [frames](clip-previews/R199.jpg) |
+| **R200** · [fsr-first-test/C1149.MP4](../big-raw-files/fsr-first-test/C1149.MP4) | 00:00:09.5 · 3840 × 2160 · 29.97 fps | Worktable tools, wires and soldering station; workshop insert. | 00:00:01.4 / 00:00:04.8 / 00:00:08.1 · [frames](clip-previews/R200.jpg) |
+| **R201** · [fsr-first-test/C1150.MP4](../big-raw-files/fsr-first-test/C1150.MP4) | 00:00:12.5 · 3840 × 2160 · 29.97 fps | Desk overview with breadboard and shoe wiring; setup coverage. | 00:00:01.9 / 00:00:06.3 / 00:00:10.6 · [frames](clip-previews/R201.jpg) |
+| **R202** · [fsr-first-test/C1151.MP4](../big-raw-files/fsr-first-test/C1151.MP4) | 00:00:10.5 · 3840 × 2160 · 29.97 fps | Attaching small sensor to shoe underside; strong assembly detail. | 00:00:01.6 / 00:00:05.3 / 00:00:08.9 · [frames](clip-previews/R202.jpg) |
+| **R203** · [fsr-first-test/C1152.MP4](../big-raw-files/fsr-first-test/C1152.MP4) | 00:00:15.0 · 3840 × 2160 · 29.97 fps | Taping sensor and wires onto sole; strong assembly detail. | 00:00:02.3 / 00:00:07.5 / 00:00:12.8 · [frames](clip-previews/R203.jpg) |
+| **R204** · [fsr-first-test/C1153.MP4](../big-raw-files/fsr-first-test/C1153.MP4) | 00:00:05.0 · 3840 × 2160 · 29.97 fps | Short close-up of taped sensor on sole; clean sensor insert. | 00:00:00.8 / 00:00:02.5 / 00:00:04.3 · [frames](clip-previews/R204.jpg) |
+| **R205** · [fsr-first-test/C1154.MP4](../big-raw-files/fsr-first-test/C1154.MP4) | 00:02:21.6 · 3840 × 2160 · 29.97 fps | Wide standing/stepping view beside monitor while wearing wired shoe; sensor-test context, no signal correlation established. | 00:00:21.2 / 00:01:10.8 / 00:02:00.4 · [frames](clip-previews/R205.jpg) |
+| **R206** · [fsr-first-test/C1155.MP4](../big-raw-files/fsr-first-test/C1155.MP4) | 00:00:08.0 · 3840 × 2160 · 29.97 fps | Shoe held up and rotated; overview of sensor-equipped shoe. | 00:00:01.2 / 00:00:04.0 / 00:00:06.8 · [frames](clip-previews/R206.jpg) |
+| **R207** · [fsr-first-test/C1156.MP4](../big-raw-files/fsr-first-test/C1156.MP4) | 00:00:12.0 · 3840 × 2160 · 29.97 fps | Close sensor on sole with pointing finger; strong sensor explanation shot. | 00:00:01.8 / 00:00:06.0 / 00:00:10.2 · [frames](clip-previews/R207.jpg) |
+| **R208** · [fsr-first-test/C1158.MP4](../big-raw-files/fsr-first-test/C1158.MP4) | 00:00:14.0 · 3840 × 2160 · 29.97 fps | Breadboard/controller wiring close-up with pointing hand; circuit explanation. | 00:00:02.1 / 00:00:07.0 / 00:00:11.9 · [frames](clip-previews/R208.jpg) |
+| **R209** · [fsr-first-test/C1159.MP4](../big-raw-files/fsr-first-test/C1159.MP4) | 00:01:15.1 · 3840 × 2160 · 29.97 fps | Seated electronics work at monitor; troubleshooting/build B-roll. | 00:00:11.3 / 00:00:37.5 / 00:01:03.8 · [frames](clip-previews/R209.jpg) |
+| **R210** · [fsr-first-test/C1160.MP4](../big-raw-files/fsr-first-test/C1160.MP4) | 00:03:40.7 · 3840 × 2160 · 29.97 fps | Wide standing test beside desk, handling wiring and looking down; long sensor-test take. | 00:00:33.1 / 00:01:50.4 / 00:03:07.6 · [frames](clip-previews/R210.jpg) |
+| **R211** · [fsr-first-test/DSC04152.JPG](../big-raw-files/fsr-first-test/DSC04152.JPG) | Image · 7008 × 4672 | Pressure-sensor package and loose sensor on dark background. | Still visually reviewed |
+| **R212** · [fsr-first-test/DSC04153.JPG](../big-raw-files/fsr-first-test/DSC04153.JPG) | Image · 7008 × 4672 | Single pressure sensor on dark background; component insert. | Still visually reviewed |
+| **R213** · [fsr-first-test/DSC04180.JPG](../big-raw-files/fsr-first-test/DSC04180.JPG) | Image · 7008 × 4672 | Wide soldering worktable with wires and tools. | Still visually reviewed |
+| **R214** · [fsr-first-test/DSC04181.JPG](../big-raw-files/fsr-first-test/DSC04181.JPG) | Image · 7008 × 4672 | Soldering station and loose wires, closer angle. | Still visually reviewed |
+| **R215** · [fsr-first-test/DSC04182.JPG](../big-raw-files/fsr-first-test/DSC04182.JPG) | Image · 7008 × 4672 | Close sensor with attached wires on worktable. | Still visually reviewed |
+| **R216** · [fsr-first-test/DSC04183.JPG](../big-raw-files/fsr-first-test/DSC04183.JPG) | Image · 7008 × 4672 | Alternate sensor/wire detail, soft focus. | Still visually reviewed |
+| **R217** · [fsr-first-test/DSC04184.JPG](../big-raw-files/fsr-first-test/DSC04184.JPG) | Image · 7008 × 4672 | Coiled leads and sensors laid out on worktable. | Still visually reviewed |
+| **R218** · [fsr-first-test/DSC04185.JPG](../big-raw-files/fsr-first-test/DSC04185.JPG) | Image · 7008 × 4672 | Desk, breadboard and long shoe sensor leads. | Still visually reviewed |
+| **R219** · [fsr-first-test/DSC04186.JPG](../big-raw-files/fsr-first-test/DSC04186.JPG) | Image · 4672 × 7008 | Wide wired shoe on floor beneath workstation. | Still visually reviewed |
+| **R220** · [fsr-first-test/DSC04187.JPG](../big-raw-files/fsr-first-test/DSC04187.JPG) | Image · 7008 × 4672 | Shoe sole held toward camera showing taped sensor. | Still visually reviewed |
+| **R221** · [fsr-first-test/DSC04188.JPG](../big-raw-files/fsr-first-test/DSC04188.JPG) | Image · 7008 × 4672 | Breadboard and jumper wires, close-up. | Still visually reviewed |
+| **R222** · [fsr-first-test/Recording 2026-08-14 170258.mp4](../big-raw-files/fsr-first-test/Recording%202026-08-14%20170258.mp4) | 00:02:04.7 · 3440 × 1440 · 30.0 fps | Screen recording of graph traces with peaks; useful sensor-data visual. Axis labels and test conditions require source-size playback. | 00:00:18.7 / 00:01:02.3 / 00:01:46.0 · [frames](clip-previews/R222.jpg) |
+| **R223** · [fsr-first-test/Recording 2026-08-17 152303.mp4](../big-raw-files/fsr-first-test/Recording%202026-08-17%20152303.mp4) | 00:03:26.5 · 3440 × 1392 · 30.0 fps | Screen recording of graph traces; early sample includes a music-app window over graph. Favor unobstructed later material; audio unreviewed. | 00:00:31.0 / 00:01:43.2 / 00:02:55.5 · [frames](clip-previews/R223.jpg) |

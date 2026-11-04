@@ -4,11 +4,13 @@ An engineering project investigating the problems experienced by people with foo
 
 ## Project Status
 
-Early research and problem-definition stage.
+Active prototype development. Mechanical prototypes 00–03 and early FSR/servo electronics have been documented. Gait-event validation, safe actuation, system integration, quantitative testing, and final publication remain in progress.
 
 ## Documentation
 
 - [Daily activity log](daily-log/Foot%20Drop%20Daily%20Note%20Index.md)
+- [Completion roadmap](project-completion-roadmap.md)
+- [Task list organized by project area](project-task-list-by-area.md)
 - [Electronics](electronics/README.md)
 - [Research](research/README.md)
 - [Prototypes](prototypes/README.md)
