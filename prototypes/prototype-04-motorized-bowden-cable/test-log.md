@@ -1,171 +1,125 @@
-# Prototype 04 — Sensor-Activated Motorized Bowden Cable
+# Prototype-04-motorized-bowden-cable
 
-- **Status:** In development; initial observations documented
+- **Prototype date:** August 28, 2026
+- **Status:** Tested; outer-housing attachment failure identified
 - **Designer and tester:** the project author
 
 ## Purpose
 
-Prototype 04 adds electronic gait detection and motorized cable pulling to the wearable Bowden-style arrangement developed in Prototype 03. The intended system detects the beginning of swing, pulls the inner string to lift the shoe, and then releases the string.
+Prototype 04 was the first version that combined the wearable Bowden-style cable from Prototype 03 with force-sensitive resistors (FSRs), gait-stage detection, and a motorized spool. The goal was to detect the transition into swing and automatically pull the inner string toward the waist to assist foot lift.
 
-This prototype has not undergone a complete controlled test. The notes below record changes and preliminary observations.
+This page records the device as it existed on August 28, 2026. Changes made after that date are documented as [Prototype 05](../prototype-05-motorized-bowden-cable-refinement/test-log.md).
 
 ## Changes From Prototype 03
 
-- Added two force-sensitive resistors under the foot.
-- Added an Arduino Uno to interpret the sensor readings.
-- Added a servo and spool to pull the inner string.
-- Added software that divides the walking cycle into four stages.
-- Added automatic activation during swing instead of pulling the string by hand.
-- Added HC-05 Bluetooth output for sensor readings, walking stage, and motor state.
+- Added one FSR under the heel and one under the forefoot.
+- Added an Arduino Uno to interpret the two sensor readings.
+- Added a servo and 20 mm spool to pull the inner string.
+- Added a 3D-printed servo case to hold the motor.
+- Added four-stage gait detection: `HEEL CONTACT`, `STANCE`, `PRE-SWING`, and `SWING`.
+- Added automatic pulling during swing instead of pulling the string by hand.
+- Added USB and HC-05 Bluetooth output for monitoring.
 
-## Current Electronics
+## August 28 Configuration
 
-| Component or setting | Current use |
+| Component or setting | Prototype 04 use |
 |---|---|
 | FSR 1 on `A1` | Heel sensor |
-| FSR 1 threshold | `1000` |
 | FSR 2 on `A2` | Forefoot sensor |
-| FSR 2 threshold | `100` |
+| Shared FSR threshold | `100` |
 | Servo on `D3` | Rotates the cable spool |
 | Spool diameter | 20 mm |
-| Pull position | `180` degrees |
+| Pull position | `30` degrees |
 | Release position | `0` degrees |
 | Maximum pull time | 1,000 milliseconds |
 | HC-05 on `D9` and `D4` | Sends monitoring information |
-| Arduino program | [Version 07](../../electronics/version_07_gait_controlled_servo_bluetooth/version_07_gait_controlled_servo_bluetooth.ino) |
+| Arduino program | [Version 06](../../electronics/version_06_gait_controlled_servo/version_06_gait_controlled_servo.ino) |
 
-## Components Laid Out
+## Complete Prototype
 
-Photo 01 shows the Prototype 04 components laid out together. The photograph includes the shoe and FSR wiring, wearable cable guides, Bowden-style tubing, waist-mounted servo and spool, Arduino, breadboard, battery holder, and external power equipment.
+Photo 01 shows the August 28 device laid out. It includes the shoe with two FSRs, thigh wrap, waist belt, Bowden-style tubing and inner string, servo and spool, Arduino, breadboard, battery holder, and external power equipment.
 
-![Prototype 04 components laid out together](media/photos/prototype-04-motorized-bowden-cable-photo-01.jpg)
+![Prototype 04 components laid out on August 28, 2026](media/photos/prototype-04-motorized-bowden-cable-photo-01.jpg)
 
-## Motor and Spool
+## Motor, Spool, and Electronics
 
-Photo 02 shows the servo mounted inside a white housing and the string wrapped around the spool. An orange marker was attached above the spool to make its rotation easier to see.
+Photos 02 and 05 show the first wearable motorized assembly. The servo, spool, Arduino, breadboard, and wiring were mounted to the cardboard waist structure.
 
-![Close-up of the Prototype 04 servo and spool](media/photos/prototype-04-motorized-bowden-cable-photo-02.jpg)
+![Top view of the worn Prototype 04 motor, spool, and electronics](media/photos/prototype-04-motorized-bowden-cable-photo-02.jpg)
 
-## CAD Files
+![Front view of the worn Prototype 04 electronics and spool](media/photos/prototype-04-motorized-bowden-cable-photo-05.jpg)
 
-The STL links below are the primary links because GitHub can display them in its 3D-file viewer. The Fusion 360 (`.f3d`) files preserve the editable source models, and the STEP files provide an exchange format for other CAD programs.
+## Worn Configuration
 
-| Part | STL preview | Other file types |
-|---|---|---|
-| Servo case | [Preview the servo case](cad/prototype-04-motorized-bowden-cable-servo-case.stl) | [Fusion 360 source](cad/prototype-04-motorized-bowden-cable-servo-case.f3d) · [STEP file](cad/prototype-04-motorized-bowden-cable-servo-case.step) |
-| Spool | [Preview the spool](cad/prototype-04-motorized-bowden-cable-spool.stl) | [Fusion 360 source](cad/prototype-04-motorized-bowden-cable-spool.f3d) · [STEP file](cad/prototype-04-motorized-bowden-cable-spool.step) |
+Photo 03 shows Prototype 04 worn during the August 28 trial. The motor and electronics were positioned at the waist, the cable passed through the thigh wrap, and the inner string continued to the shoe.
 
-## How Gait Detection Changed
+![Prototype 04 worn during the August 28 trial](media/photos/prototype-04-motorized-bowden-cable-photo-03.png)
 
-| Code stage | Detection method | Motor behavior | Important change |
-|---|---|---|---|
-| Version 04 | FSR 2 pressure was mapped directly to a servo position | More pressure produced a larger servo command | This controlled the servo from pressure but did not identify walking stages |
-| Version 05 | Heel and forefoot FSRs were compared with one shared threshold of `100` | No motor control | Added `HEEL CONTACT`, `STANCE`, `PRE-SWING`, and `SWING` labels |
-| Version 06 | Used the same four stages and remembered whether `PRE-SWING` occurred before `SWING` | Pulled to 30 degrees during a valid swing and released at contact or after one second | Prevented both unloaded sensors at startup from automatically activating the motor |
-| Version 07 | Kept the pre-swing-to-swing sequence but gave each FSR its own threshold | Pulls to 180 degrees and returns to 0 degrees | Raised FSR 1 to `1000` because noise reached approximately `800`; FSR 2 remained at `100` |
+## Shoe Sensors and Electronics
+
+Photo 04 shows the sensor-equipped shoe beside the Arduino, breadboard, power equipment, and the rest of the cable system.
+
+![Prototype 04 electronics and sensor-equipped shoe](media/photos/prototype-04-motorized-bowden-cable-photo-04.jpg)
 
 ## Current Activation Sequence
 
 ![Eight phases of the normal gait cycle across stance and swing](media/diagrams/prototype-04-eight-phase-gait-cycle.webp)
 
-The code combines the eight gait phases into four sensor states. Heel strike corresponds to `HEEL CONTACT`; loading response through terminal stance corresponds to `STANCE`; pre-swing corresponds to `PRE-SWING`; and toe-off through terminal swing corresponds to `SWING`.
+Version 06 grouped the gait cycle into four sensor states:
 
 | Heel FSR | Forefoot FSR | Detected stage | Servo behavior |
 |---|---|---|---|
 | Pressed | Not pressed | Heel contact | Released at 0 degrees |
 | Pressed | Pressed | Stance | Released at 0 degrees |
 | Not pressed | Pressed | Pre-swing | Arms the motor |
-| Not pressed after pre-swing | Not pressed | Swing | Pulls to 180 degrees |
+| Not pressed after pre-swing | Not pressed | Swing | Pulls to 30 degrees |
 
-The motor does not activate just because both sensors are unloaded. `PRE-SWING` must occur first. This sequence helps distinguish an actual step from an unloaded shoe at startup.
+The servo only pulled after `PRE-SWING` was detected immediately before `SWING`. This prevented an unloaded shoe at startup from automatically activating the motor. The servo returned to 0 degrees at contact or after one second.
 
-## FSR Placement
+## Initial Trial
 
-Photo 03 shows the two FSRs taped to the bottom of the shoe. One sensor is positioned near the heel and the other is positioned under the forefoot. Their wires run away from the shoe toward the electronics.
+The August 28 trial checked whether the sensors, gait logic, servo, spool, cable, and wearable structure could operate together. The prototype was worn and short walking movements were recorded.
 
-![Heel and forefoot FSRs attached to the bottom of the shoe](media/photos/prototype-04-motorized-bowden-cable-photo-03.jpg)
+The main problem was that the motor-side end of the outer tube was not secured. When the motor pulled, the entire cable assembly moved and changed position instead of the outer housing remaining fixed. Because a Bowden cable depends on fixed housing endpoints, the motor could not create a useful pull through the inner cable or produce a noticeable pull on the foot.
 
-## Observations
+The trial established that the sensors, gait logic, servo, and wearable structure could be combined, but the mechanical transmission did not work as intended.
 
-### Sensor Readings
+## CAD Files
 
-- FSR 1 produced unwanted readings ranging from approximately `0` to `800`.
-- The original threshold of `100` caused some of this noise to be interpreted as pressure.
-- Raising the FSR 1 threshold to `1000` worked during the later check.
-- FSR 2 continued using a threshold of `100`.
-- The cause of FSR 1's large noise range has not been identified.
+The STL links are provided first because GitHub can display them in its 3D-file viewer. The Fusion 360 (`.f3d`) files are editable source models, and the STEP files can be opened in other CAD programs.
 
-Photo 05 shows the sensor information in the serial plotter. FSR 1 and FSR 2 are displayed as separate lines so their changes over time can be compared.
+| Part | STL preview | Other file types |
+|---|---|---|
+| Servo case | [Preview the servo case](cad/prototype-04-motorized-bowden-cable-servo-case.stl) | [Fusion 360 source](cad/prototype-04-motorized-bowden-cable-servo-case.f3d) · [STEP file](cad/prototype-04-motorized-bowden-cable-servo-case.step) |
+| Spool | [Preview the spool](cad/prototype-04-motorized-bowden-cable-spool.stl) | [Fusion 360 source](cad/prototype-04-motorized-bowden-cable-spool.f3d) · [STEP file](cad/prototype-04-motorized-bowden-cable-spool.step) |
 
-![Serial plotter showing the FSR 1 and FSR 2 readings](media/photos/prototype-04-motorized-bowden-cable-photo-05.png)
 
-### Motor and Cable
 
-- During an early powered attempt, motor movement did not create a noticeable difference at the shoe.
-- The outer tubing moved while the motor pulled.
-- A possible explanation is that part of the motor movement moved the outer housing instead of moving only the inner string.
-- The motor command was later increased from 30 degrees to 180 degrees.
-- The current spool diameter is 20 mm.
-- A 180-degree rotation of a 20 mm diameter spool theoretically winds about 31.4 mm of string at a single layer. Actual string movement has not been measured and may be lower because of slipping, housing movement, or a changing winding diameter.
+### Test Video
 
-### Making Cable Movement More Visible
-
-Photo 04 shows colored markers attached at different locations along the string. The green and blue markers make small changes in string position easier to see in photographs and video.
-
-![Colored markers attached to the string to make cable movement easier to observe](media/photos/prototype-04-motorized-bowden-cable-photo-04.jpg)
-
-### Servo Troubleshooting
-
-- The original servo stopped responding during development.
-- A separate [servo motor test sketch](../../electronics/servo_motor_test/servo_motor_test.ino) was created to isolate the servo from the sensors, Bluetooth, and gait logic.
-- The servo was replaced during troubleshooting.
-- Continuous Bluetooth output remains a possible source of servo timing interference, but this has not been confirmed through a controlled comparison.
-
-## Information Not Yet Measured
-
-- Actual inner-string movement
-- Movement of the outer housing
-- Toe-height change
-- Foot-angle change
-- Cable force
-- Number of successful and missed motor activations
-- Delay between detected swing and motor movement
-
-## Evidence
-
-- [x] Components laid out
-- [x] Motor and spool close-up
-- [x] FSR placement under the shoe
-- [x] Method for making string movement more visible
-- [x] FSR reading plot
-- [x] Servo-case and spool CAD files
-- [ ] Photograph of the complete prototype worn on a person
-- [ ] Additional views of the worn cable routing
-- [ ] Motor-side housing attachment
-- [ ] Leg-side housing attachment
-- [ ] Electronics wiring diagram
-- [ ] Video of the sensor and motor behavior
-
-The worn-configuration photographs can begin with Photo 06 when they are added.
+- [Watch the Prototype 04 test video](media/videos/prototype04_test_video.mp4)
+- [Watch the Prototype 04 test video on YouTube](https://youtu.be/gW0cVYA1z4w)
 
 ## Photo Index
 
 | Photo | Description |
 |---|---|
-| 01 | All Prototype 04 parts laid out |
-| 02 | Close-up of the motor and spool |
-| 03 | Close-up of the heel and forefoot FSR sensors |
-| 04 | Colored markers used to make string movement easier to see |
-| 05 | FSR reading information in the serial plotter |
-| 06 onward | Reserved for photographs showing the prototype worn on a person |
+| 01 | Complete August 28 device laid out |
+| 02 | Top view of the worn motor, spool, and electronics |
+| 03 | Full prototype worn during the initial trial |
+| 04 | Electronics and sensor-equipped shoe |
+| 05 | Front view of the worn electronics and spool |
 
-## Next Step
+## Limitations
 
-The next step is to secure both ends of the outer housing and observe whether a 180-degree spool rotation produces repeatable movement of the inner string. This should first be observed on an empty shoe or model foot.
+- The trial was qualitative rather than a controlled experiment.
+- The motor-side end of the outer housing was not anchored to the waist platform.
+- Movement was transferred into the whole cable assembly instead of only the inner cable.
+- The motor and inner cable did not produce a useful pull on the foot.
+- Cable travel and foot movement were not measured.
+- The shared threshold of `100` had not yet been adjusted for different sensor behavior.
+- The 30-degree motor command had not been shown to create a measurable change at the shoe.
 
-## Safety Notes
+## Next Iteration
 
-- Keep the spool disconnected from the person during initial powered checks.
-- Keep fingers, hair, clothing, and wires away from the rotating spool.
-- Include a quick-release connection before wearable powered testing.
-- Stop if the servo stalls, becomes hot, or pulls unexpectedly.
+Prototype 05 secured the end of the outer housing to the waist-belt platform so its endpoint remained a fixed distance from the motor. It also added a larger motor command, separate sensor thresholds, and markers for observing the inner cable. These changes are documented in [Prototype 05](../prototype-05-motorized-bowden-cable-refinement/test-log.md).
