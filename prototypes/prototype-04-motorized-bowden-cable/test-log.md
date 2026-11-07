@@ -61,6 +61,16 @@ Photo 04 shows the sensor-equipped shoe beside the Arduino, breadboard, power eq
 
 ![Prototype 04 electronics and sensor-equipped shoe](media/photos/prototype-04-motorized-bowden-cable-photo-04.jpg)
 
+Photo 06 shows the two FSRs attached to the bottom of the shoe. One sensor was positioned under the heel and the other under the forefoot.
+
+![Heel and forefoot FSRs attached to the bottom of the shoe](media/photos/prototype-04-motorized-bowden-cable-photo-06.jpg)
+
+## Sensor Readings
+
+Photo 07 shows the FSR 1 and FSR 2 readings as separate lines in the serial plotter. This made it possible to compare how the heel and forefoot sensor values changed during steps.
+
+![Serial plotter showing the heel and forefoot FSR readings](media/photos/prototype-04-motorized-bowden-cable-photo-07.png)
+
 ## Current Activation Sequence
 
 ![Eight phases of the normal gait cycle across stance and swing](media/diagrams/prototype-04-eight-phase-gait-cycle.webp)
@@ -109,6 +119,8 @@ The STL links are provided first because GitHub can display them in its 3D-file 
 | 03 | Full prototype worn during the initial trial |
 | 04 | Electronics and sensor-equipped shoe |
 | 05 | Front view of the worn electronics and spool |
+| 06 | Heel and forefoot FSR placement under the shoe |
+| 07 | Heel and forefoot FSR readings in the serial plotter |
 
 ## Limitations
 
