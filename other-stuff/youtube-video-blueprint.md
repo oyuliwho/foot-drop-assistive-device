@@ -33,11 +33,11 @@ These timings are editing targets. Shorten sections if the available evidence su
 
 ## What you already have
 
-- Prototype 00: `prototypes/prototype-00-foot-lift/media/videos/prototype00_test_video.mp4`.
-- Prototype 01: `prototypes/prototype-01-direct-cord-drill/media/videos/prototype01_test_video.mp4`.
-- Prototype 02: `prototypes/prototype-02-bowden-cable-routing/media/videos/prototype02_build_test_video.mp4` and `prototype02_test_video.mp4`.
-- Prototype 03: `prototypes/prototype-03-wearable-bowden-cable/media/videos/prototype03_test_video.mp4`, plus documented before/after and knee-interference photos.
-- Prototype 04: five organized images in its test log: component layout, motor/spool, sensor placement, string markers, and sensor plot. Raw MP4s exist under `big-raw-files/04-proto-motor`.
+- Prototype 00: `../prototypes/prototype-00-foot-lift/media/videos/prototype00_test_video.mp4`.
+- Prototype 01: `../prototypes/prototype-01-direct-cord-drill/media/videos/prototype01_test_video.mp4`.
+- Prototype 02: `../prototypes/prototype-02-bowden-cable-routing/media/videos/prototype02_build_test_video.mp4` and `prototype02_test_video.mp4`.
+- Prototype 03: `../prototypes/prototype-03-wearable-bowden-cable/media/videos/prototype03_test_video.mp4`, plus documented before/after and knee-interference photos.
+- Prototype 04: five organized images in its test log: component layout, motor/spool, sensor placement, string markers, and sensor plot. Raw MP4s exist under `../big-raw-files/04-proto-motor`.
 - CAD sources, wiring images, and code history for short explanatory inserts.
 
 The raw folders `05-proto` and `06-proto` need identification before use. Some filenames and sizes repeat between `04-proto-motor` and `05-proto`; do not assume these are separate experiments or delete them based on names alone. Folder numbers are not verified prototype identities.

@@ -9,8 +9,9 @@ Active prototype development. Mechanical prototypes 00–03 and early FSR/servo 
 ## Documentation
 
 - [Daily activity log](daily-log/Foot%20Drop%20Daily%20Note%20Index.md)
-- [Completion roadmap](project-completion-roadmap.md)
-- [Task list organized by project area](project-task-list-by-area.md)
+- [Completion roadmap](other-stuff/project-completion-roadmap.md)
+- [Task list organized by project area](other-stuff/project-task-list-by-area.md)
 - [Electronics](electronics/README.md)
 - [Research](research/README.md)
 - [Prototypes](prototypes/README.md)
+- [Other stuff: planning and reference documents](other-stuff/)

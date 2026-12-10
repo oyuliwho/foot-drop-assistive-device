@@ -44,10 +44,10 @@ Do not describe the study merely as testing whether the invention works or wheth
 
 ## Documents available in this workspace
 
-- `prototypes/prototype-00-foot-lift/test-log.md`: build record and preliminary observations.
-- `notes/problem-definition/interviewee-problem-map.md`: design background; do not treat it as approved research data.
-- `notes/interviews/raw/interviewee-interview_transcript.md`: private source material; do not include quotations or identifying details without informed permission and the required ethics review.
-- `research/README.md`: bibliography starting point; sources must be independently read and cited by the student.
+- `../prototypes/prototype-00-foot-lift/test-log.md`: build record and preliminary observations.
+- `../notes/problem-definition/interviewee-problem-map.md`: design background; do not treat it as approved research data.
+- `../notes/interviews/raw/interviewee-interview_transcript.md`: private source material; do not include quotations or identifying details without informed permission and the required ethics review.
+- `../research/README.md`: bibliography starting point; sources must be independently read and cited by the student.
 
 ## Official JEI pages
 

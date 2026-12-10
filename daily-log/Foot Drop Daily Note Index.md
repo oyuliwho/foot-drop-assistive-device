@@ -125,7 +125,7 @@
   - Sensors and control software can detect movement and determine when assistance is applied.
 - **Used**
   - `projects/foot-drop/README.md`
-  - `projects/foot-drop/project-inventory.md`
+  - [Project inventory](../other-stuff/project-inventory.md)
   - the interviewee interview and problem-map files.
   - Git and GitHub.
   - [Harvard soft-exosuit video](https://www.youtube.com/watch?v=aeDm5yFYt10)
@@ -477,7 +477,7 @@
   - Updated the [Prototype 03 test log](../prototypes/prototype-03-wearable-bowden-cable/test-log.md) with the standing cable-stability test, seated pull test, knee-flexion problem, and thigh-wrap terminology.
   - Added Photo 13 and the [Prototype 03 test video](../prototypes/prototype-03-wearable-bowden-cable/media/videos/prototype03_test_video.mp4) to the Prototype 03 documentation.
   - Published [Prototype 03 and its video to GitHub](../prototypes/prototype-03-wearable-bowden-cable/test-log.md).
-  - Published the [research folder](../research/README.md), [Prototypes 00–03](../prototypes/README.md), [electronics folder](../electronics/README.md), [JEI assessment](../JEI-submission-assessment.md), and daily documentation to GitHub in separate commits.
+  - Published the [research folder](../research/README.md), [Prototypes 00–03](../prototypes/README.md), [electronics folder](../electronics/README.md), [JEI assessment](../other-stuff/JEI-submission-assessment.md), and daily documentation to GitHub in separate commits.
   - Located the project’s electronics photos and wiring diagrams, including the [HC-05 wiring diagram](evidence/2026-08-15-hc05-wiring-diagram.png).
   - Added dated photos and corrected activity dates in this log.
 - **Evidence**
@@ -495,7 +495,7 @@
 
 - **Did**
   - Organized and pushed the daily log.
-  - Created the [project completion roadmap](../project-completion-roadmap.md) and [task list by project area](../project-task-list-by-area.md).
+  - Created the [project completion roadmap](../other-stuff/project-completion-roadmap.md) and [task list by project area](../other-stuff/project-task-list-by-area.md).
   - Edited [Version 05](../electronics/version_05_fsr_gait_state_detection/version_05_fsr_gait_state_detection.ino).
   - Planned the motor-and-spool system.
   - Created a [servo-winch diagram](../prototypes/prototype-03-wearable-bowden-cable/media/diagrams/prototype-03-servo-winch-mechanism.svg).
